@@ -1,0 +1,179 @@
+# API 测试示例
+
+本文档提供了使用 VS Code REST Client 扩展测试 API 的示例
+
+## 环境变量
+@baseUrl = http://localhost:3000
+@token = 
+
+### ==================== 健康检查 ====================
+
+### 健康检查
+GET {{baseUrl}}/health
+
+### ==================== 认证接口 ====================
+
+### 1. 用户登录
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+### 2. 用户注册
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "123456",
+  "email": "test@example.com"
+}
+
+### 3. 获取用户信息
+GET {{baseUrl}}/api/auth/userinfo
+Authorization: Bearer {{token}}
+
+### 4. 登出
+POST {{baseUrl}}/api/auth/logout
+Authorization: Bearer {{token}}
+
+### ==================== 用户管理 ====================
+
+### 5. 获取用户列表
+GET {{baseUrl}}/api/users?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### 6. 搜索用户
+GET {{baseUrl}}/api/users?keyword=admin
+Authorization: Bearer {{token}}
+
+### 7. 获取用户详情
+GET {{baseUrl}}/api/users/1
+Authorization: Bearer {{token}}
+
+### 8. 创建用户
+POST {{baseUrl}}/api/users
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "username": "newuser",
+  "password": "123456",
+  "email": "newuser@example.com",
+  "phone": "13800138000",
+  "roleIds": [2]
+}
+
+### 9. 更新用户
+PUT {{baseUrl}}/api/users/2
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "email": "updated@example.com",
+  "phone": "13900139000",
+  "status": 1
+}
+
+### 10. 删除用户
+DELETE {{baseUrl}}/api/users/2
+Authorization: Bearer {{token}}
+
+### ==================== 角色管理 ====================
+
+### 11. 获取所有角色
+GET {{baseUrl}}/api/roles/all
+Authorization: Bearer {{token}}
+
+### 12. 获取角色列表
+GET {{baseUrl}}/api/roles?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### 13. 获取角色详情
+GET {{baseUrl}}/api/roles/1
+Authorization: Bearer {{token}}
+
+### 14. 创建角色
+POST {{baseUrl}}/api/roles
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "编辑",
+  "code": "editor",
+  "description": "编辑角色",
+  "permissionIds": [1, 2, 3]
+}
+
+### 15. 更新角色
+PUT {{baseUrl}}/api/roles/3
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "编辑者",
+  "description": "编辑者角色",
+  "permissionIds": [1, 2, 3, 4]
+}
+
+### 16. 删除角色
+DELETE {{baseUrl}}/api/roles/3
+Authorization: Bearer {{token}}
+
+### 17. 分配权限
+POST {{baseUrl}}/api/roles/2/permissions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "permissionIds": [1, 2, 3]
+}
+
+### ==================== 权限管理 ====================
+
+### 18. 获取权限树
+GET {{baseUrl}}/api/permissions/tree
+Authorization: Bearer {{token}}
+
+### 19. 获取权限列表
+GET {{baseUrl}}/api/permissions
+Authorization: Bearer {{token}}
+
+### 20. 按类型获取权限
+GET {{baseUrl}}/api/permissions?type=menu
+Authorization: Bearer {{token}}
+
+### 21. 获取权限详情
+GET {{baseUrl}}/api/permissions/1
+Authorization: Bearer {{token}}
+
+### 22. 创建权限
+POST {{baseUrl}}/api/permissions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "文章管理",
+  "code": "article:manage",
+  "type": "menu",
+  "path": "/articles",
+  "icon": "file",
+  "sort": 10
+}
+
+### 23. 更新权限
+PUT {{baseUrl}}/api/permissions/20
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "内容管理",
+  "sort": 11
+}
+
+### 24. 删除权限
+DELETE {{baseUrl}}/api/permissions/20
+Authorization: Bearer {{token}}

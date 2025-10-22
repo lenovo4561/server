@@ -1,0 +1,166 @@
+### 积分墙Plus配置 - API测试文件
+### 基础URL
+@baseUrl = http://localhost:3000/api
+@token = YOUR_AUTH_TOKEN_HERE
+
+### ==========================================
+### 1. 创建积分墙Plus配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "app_id": 1,
+  "name": "测试积分墙Plus",
+  "type": "offerwall_plus",
+  "platform": "iOS",
+  "is_test": true,
+  "currency_type": "coin",
+  "exchange_rate_type": "default",
+  "exchange_rate_value": 1.0,
+  "theme": "clean",
+  "title_color": "#333333",
+  "title_bg": "#ffffff",
+  "ad_text_color": "#a2a2a2",
+  "ad_content_color": "#666666",
+  "ad_bg_color": "#eaeaea",
+  "ad_inner_bg_color": "#f9f9f9",
+  "ad_button_text_color": "#ffffff",
+  "ad_button_color": "#999999",
+  "vc_reward_color": "#808080",
+  "vc_reward_bg": "#f0f0f0",
+  "background_color": "#d2d2d2",
+  "positions": ["app_launch", "main_menu"],
+  "auto_refresh": false,
+  "display_count": 10,
+  "remark": "测试配置"
+}
+
+### ==========================================
+### 2. 获取配置列表
+### ==========================================
+GET {{baseUrl}}/offerwall-configs?page=1&pageSize=10&app_id=1
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 3. 获取配置详情
+### ==========================================
+GET {{baseUrl}}/offerwall-configs/1
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 4. 更新配置
+### ==========================================
+PUT {{baseUrl}}/offerwall-configs/1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "更新后的积分墙Plus",
+  "theme": "deep_blue",
+  "title_color": "#ffffff",
+  "title_bg": "#0052b7"
+}
+
+### ==========================================
+### 5. 锁定配置（发布到客户端）
+### ==========================================
+POST {{baseUrl}}/offerwall-configs/1/lock
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 6. 解锁配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs/1/unlock
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 7. 复制配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs/1/duplicate
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 8. 删除配置
+### ==========================================
+DELETE {{baseUrl}}/offerwall-configs/1
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 9. 批量删除配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs/batch-delete
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "ids": [1, 2, 3]
+}
+
+### ==========================================
+### 10. 获取客户端配置（客户端调用，无需认证）
+### ==========================================
+GET {{baseUrl}}/client/offerwall-configs?app_id=1&platform=iOS
+
+### ==========================================
+### 11. 搜索配置
+### ==========================================
+GET {{baseUrl}}/offerwall-configs?keyword=测试&status=2&type=offerwall_plus
+Authorization: Bearer {{token}}
+
+### ==========================================
+### 12. 创建Deep Blue主题配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "app_id": 1,
+  "name": "Deep Blue积分墙",
+  "type": "offerwall_plus",
+  "platform": "iOS",
+  "theme": "deep_blue",
+  "title_color": "#ffffff",
+  "title_bg": "#0052b7",
+  "ad_text_color": "#eef3ff",
+  "ad_content_color": "#bfdbfe",
+  "ad_bg_color": "#324159",
+  "ad_inner_bg_color": "#2563eb",
+  "ad_button_text_color": "#ffffff",
+  "ad_button_color": "#009ca0",
+  "vc_reward_color": "#99d7f3",
+  "vc_reward_bg": "#1e40af",
+  "background_color": "#172554",
+  "positions": ["app_launch"],
+  "display_count": 10
+}
+
+### ==========================================
+### 13. 创建Tappy主题配置
+### ==========================================
+POST {{baseUrl}}/offerwall-configs
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "app_id": 1,
+  "name": "Tappy积分墙",
+  "type": "offerwall_plus",
+  "platform": "iOS",
+  "theme": "tappy",
+  "title_color": "#ffffff",
+  "title_bg": "#dc2626",
+  "ad_text_color": "#7f1d1d",
+  "ad_content_color": "#991b1b",
+  "ad_bg_color": "#fecaca",
+  "ad_inner_bg_color": "#ffffff",
+  "ad_button_text_color": "#ffffff",
+  "ad_button_color": "#f97316",
+  "vc_reward_color": "#991b1b",
+  "vc_reward_bg": "#fee2e2",
+  "background_color": "#fef2f2",
+  "positions": ["app_launch", "store"],
+  "display_count": 15
+}

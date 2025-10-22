@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图片上传测试</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+    .upload-section {
+      margin: 20px 0;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .upload-section h2 {
+      margin-top: 0;
+    }
+    input[type="file"] {
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px 20px;
+      background: #409EFF;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #66b1ff;
+    }
+    .result {
+      margin-top: 10px;
+      padding: 10px;
+      background: #f5f5f5;
+      border-radius: 4px;
+      white-space: pre-wrap;
+    }
+    .preview {
+      margin-top: 10px;
+    }
+    .preview img {
+      max-width: 300px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>图片上传功能测试</h1>
+  
+  <div class="upload-section">
+    <h2>1. 单图片上传测试</h2>
+    <input type="file" id="singleFile" accept="image/*">
+    <button onclick="uploadSingle()">上传</button>
+    <div id="singleResult" class="result" style="display:none;"></div>
+    <div id="singlePreview" class="preview"></div>
+  </div>
+
+  <div class="upload-section">
+    <h2>2. 多图片上传测试</h2>
+    <input type="file" id="multiFiles" accept="image/*" multiple>
+    <button onclick="uploadMultiple()">上传</button>
+    <div id="multiResult" class="result" style="display:none;"></div>
+    <div id="multiPreview" class="preview"></div>
+  </div>
+
+  <script>
+    const API_BASE = 'http://localhost:3000/api';
+    
+    // 模拟登录获取 token（需要替换成真实的 token）
+    const TOKEN = localStorage.getItem('token') || 'test-token';
+
+    async function uploadSingle() {
+      const fileInput = document.getElementById('singleFile');
+      const resultDiv = document.getElementById('singleResult');
+      const previewDiv = document.getElementById('singlePreview');
+      
+      if (!fileInput.files[0]) {
+        alert('请选择文件');
+        return;
+      }
+
+      const formData = new FormData();
+      formData.append('file', fileInput.files[0]);
+
+      try {
+        resultDiv.textContent = '上传中...';
+        resultDiv.style.display = 'block';
+        previewDiv.innerHTML = '';
+
+        const response = await fetch(`${API_BASE}/upload/image`, {
+          method: 'POST',
+          headers: {
+            'Authorization': `Bearer ${TOKEN}`
+          },
+          body: formData
+        });
+
+        const result = await response.json();
+        resultDiv.textContent = JSON.stringify(result, null, 2);
+
+        if (result.code === 200 && result.data) {
+          // 显示预览
+          const img = document.createElement('img');
+          img.src = `http://localhost:3000${result.data.url}`;
+          img.alt = result.data.originalname;
+          previewDiv.innerHTML = '<p>上传成功！预览：</p>';
+          previewDiv.appendChild(img);
+        }
+      } catch (error) {
+        resultDiv.textContent = `错误: ${error.message}`;
+        console.error('上传失败:', error);
+      }
+    }
+
+    async function uploadMultiple() {
+      const fileInput = document.getElementById('multiFiles');
+      const resultDiv = document.getElementById('multiResult');
+      const previewDiv = document.getElementById('multiPreview');
+      
+      if (fileInput.files.length === 0) {
+        alert('请选择文件');
+        return;
+      }
+
+      const formData = new FormData();
+      Array.from(fileInput.files).forEach(file => {
+        formData.append('files', file);
+      });
+
+      try {
+        resultDiv.textContent = '上传中...';
+        resultDiv.style.display = 'block';
+        previewDiv.innerHTML = '';
+
+        const response = await fetch(`${API_BASE}/upload/images`, {
+          method: 'POST',
+          headers: {
+            'Authorization': `Bearer ${TOKEN}`
+          },
+          body: formData
+        });
+
+        const result = await response.json();
+        resultDiv.textContent = JSON.stringify(result, null, 2);
+
+        if (result.code === 200 && result.data && result.data.images) {
+          // 显示预览
+          previewDiv.innerHTML = '<p>上传成功！预览：</p>';
+          result.data.images.forEach(img => {
+            const imgEl = document.createElement('img');
+            imgEl.src = `http://localhost:3000${img.url}`;
+            imgEl.alt = img.originalname;
+            imgEl.style.marginRight = '10px';
+            previewDiv.appendChild(imgEl);
+          });
+        }
+      } catch (error) {
+        resultDiv.textContent = `错误: ${error.message}`;
+        console.error('上传失败:', error);
+      }
+    }
+  </script>
+</body>
+</html>
