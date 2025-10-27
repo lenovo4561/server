@@ -1,0 +1,192 @@
+-- 数据分析相关表结构
+-- 用于存储H5埋点数据
+
+-- 1. 页面浏览记录表
+CREATE TABLE IF NOT EXISTS `analytics_page_views` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+  `session_id` VARCHAR(100) NOT NULL COMMENT '会话ID',
+  `task_id` INT(11) DEFAULT NULL COMMENT '关联的任务ID',
+  `user_id` INT(11) DEFAULT NULL COMMENT '用户ID',
+  `app_key` VARCHAR(50) DEFAULT NULL COMMENT '应用标识',
+  
+  -- 页面信息
+  `page_url` VARCHAR(500) NOT NULL COMMENT '页面URL',
+  `page_pathname` VARCHAR(200) DEFAULT NULL COMMENT '页面路径',
+  `page_title` VARCHAR(200) DEFAULT NULL COMMENT '页面标题',
+  `referrer` VARCHAR(500) DEFAULT NULL COMMENT '来源URL',
+  `url_params` JSON DEFAULT NULL COMMENT 'URL参数(JSON)',
+  
+  -- 设备信息
+  `ip_address` VARCHAR(50) DEFAULT NULL COMMENT 'IP地址',
+  `user_agent` VARCHAR(500) DEFAULT NULL COMMENT 'User Agent',
+  `device_type` VARCHAR(20) DEFAULT NULL COMMENT '设备类型(mobile/tablet/desktop)',
+  `os_type` VARCHAR(50) DEFAULT NULL COMMENT '操作系统',
+  `browser_type` VARCHAR(50) DEFAULT NULL COMMENT '浏览器类型',
+  `platform` VARCHAR(50) DEFAULT NULL COMMENT '平台',
+  `language` VARCHAR(20) DEFAULT NULL COMMENT '语言',
+  `timezone` VARCHAR(50) DEFAULT NULL COMMENT '时区',
+  
+  -- 屏幕信息
+  `screen_width` INT(11) DEFAULT NULL COMMENT '屏幕宽度',
+  `screen_height` INT(11) DEFAULT NULL COMMENT '屏幕高度',
+  `window_width` INT(11) DEFAULT NULL COMMENT '窗口宽度',
+  `window_height` INT(11) DEFAULT NULL COMMENT '窗口高度',
+  `device_pixel_ratio` DECIMAL(3,2) DEFAULT NULL COMMENT '设备像素比',
+  
+  -- 地理位置
+  `latitude` DECIMAL(10,7) DEFAULT NULL COMMENT '纬度',
+  `longitude` DECIMAL(10,7) DEFAULT NULL COMMENT '经度',
+  `location_accuracy` INT(11) DEFAULT NULL COMMENT '位置精度(米)',
+  
+  -- 性能指标
+  `load_time` INT(11) DEFAULT NULL COMMENT '页面加载时间(ms)',
+  `stay_duration` INT(11) DEFAULT NULL COMMENT '停留时长(ms)',
+  
+  -- 时间戳
+  `view_time` BIGINT(20) NOT NULL COMMENT '浏览时间戳',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  
+  PRIMARY KEY (`id`),
+  KEY `idx_session_id` (`session_id`),
+  KEY `idx_task_id` (`task_id`),
+  KEY `idx_user_id` (`user_id`),
+  KEY `idx_app_key` (`app_key`),
+  KEY `idx_view_time` (`view_time`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='页面浏览记录表';
+
+-- 2. 用户行为事件表
+CREATE TABLE IF NOT EXISTS `analytics_events` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+  `session_id` VARCHAR(100) NOT NULL COMMENT '会话ID',
+  `task_id` INT(11) DEFAULT NULL COMMENT '关联的任务ID',
+  `user_id` INT(11) DEFAULT NULL COMMENT '用户ID',
+  `app_key` VARCHAR(50) DEFAULT NULL COMMENT '应用标识',
+  
+  -- 事件信息
+  `event_name` VARCHAR(100) NOT NULL COMMENT '事件名称',
+  `event_data` JSON DEFAULT NULL COMMENT '事件数据(JSON)',
+  `page_url` VARCHAR(500) DEFAULT NULL COMMENT '页面URL',
+  
+  -- 时间戳
+  `event_time` BIGINT(20) NOT NULL COMMENT '事件时间戳',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  
+  PRIMARY KEY (`id`),
+  KEY `idx_session_id` (`session_id`),
+  KEY `idx_task_id` (`task_id`),
+  KEY `idx_user_id` (`user_id`),
+  KEY `idx_event_name` (`event_name`),
+  KEY `idx_event_time` (`event_time`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='用户行为事件表';
+
+-- 3. 图片曝光记录表
+CREATE TABLE IF NOT EXISTS `analytics_image_exposures` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+  `session_id` VARCHAR(100) NOT NULL COMMENT '会话ID',
+  `task_id` INT(11) DEFAULT NULL COMMENT '关联的任务ID',
+  `user_id` INT(11) DEFAULT NULL COMMENT '用户ID',
+  `app_key` VARCHAR(50) DEFAULT NULL COMMENT '应用标识',
+  
+  -- 图片信息
+  `image_src` VARCHAR(500) NOT NULL COMMENT '图片URL',
+  `image_alt` VARCHAR(200) DEFAULT NULL COMMENT '图片alt属性',
+  `image_title` VARCHAR(200) DEFAULT NULL COMMENT '图片title属性',
+  `image_id` VARCHAR(100) DEFAULT NULL COMMENT '图片id属性',
+  `image_class` VARCHAR(200) DEFAULT NULL COMMENT '图片class属性',
+  `image_width` INT(11) DEFAULT NULL COMMENT '图片宽度',
+  `image_height` INT(11) DEFAULT NULL COMMENT '图片高度',
+  `image_dataset` JSON DEFAULT NULL COMMENT '图片dataset(JSON)',
+  
+  -- 页面信息
+  `page_url` VARCHAR(500) DEFAULT NULL COMMENT '页面URL',
+  
+  -- 时间戳
+  `exposure_time` BIGINT(20) NOT NULL COMMENT '曝光时间戳',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  
+  PRIMARY KEY (`id`),
+  KEY `idx_session_id` (`session_id`),
+  KEY `idx_task_id` (`task_id`),
+  KEY `idx_user_id` (`user_id`),
+  KEY `idx_image_src` (`image_src`(255)),
+  KEY `idx_exposure_time` (`exposure_time`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='图片曝光记录表';
+
+-- 4. 点击行为记录表
+CREATE TABLE IF NOT EXISTS `analytics_clicks` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+  `session_id` VARCHAR(100) NOT NULL COMMENT '会话ID',
+  `task_id` INT(11) DEFAULT NULL COMMENT '关联的任务ID',
+  `user_id` INT(11) DEFAULT NULL COMMENT '用户ID',
+  `app_key` VARCHAR(50) DEFAULT NULL COMMENT '应用标识',
+  
+  -- 元素信息
+  `element_tag` VARCHAR(50) DEFAULT NULL COMMENT '元素标签',
+  `element_id` VARCHAR(100) DEFAULT NULL COMMENT '元素ID',
+  `element_class` VARCHAR(200) DEFAULT NULL COMMENT '元素class',
+  `element_text` TEXT DEFAULT NULL COMMENT '元素文本',
+  `element_href` VARCHAR(500) DEFAULT NULL COMMENT '链接地址',
+  `element_src` VARCHAR(500) DEFAULT NULL COMMENT '资源地址',
+  `element_dataset` JSON DEFAULT NULL COMMENT '元素dataset(JSON)',
+  
+  -- 点击位置
+  `click_x` INT(11) DEFAULT NULL COMMENT '点击X坐标',
+  `click_y` INT(11) DEFAULT NULL COMMENT '点击Y坐标',
+  `page_x` INT(11) DEFAULT NULL COMMENT '页面X坐标',
+  `page_y` INT(11) DEFAULT NULL COMMENT '页面Y坐标',
+  
+  -- 页面信息
+  `page_url` VARCHAR(500) DEFAULT NULL COMMENT '页面URL',
+  
+  -- 时间戳
+  `click_time` BIGINT(20) NOT NULL COMMENT '点击时间戳',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  
+  PRIMARY KEY (`id`),
+  KEY `idx_session_id` (`session_id`),
+  KEY `idx_task_id` (`task_id`),
+  KEY `idx_user_id` (`user_id`),
+  KEY `idx_element_id` (`element_id`),
+  KEY `idx_click_time` (`click_time`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='点击行为记录表';
+
+-- 5. 会话汇总表
+CREATE TABLE IF NOT EXISTS `analytics_sessions` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+  `session_id` VARCHAR(100) NOT NULL UNIQUE COMMENT '会话ID',
+  `task_id` INT(11) DEFAULT NULL COMMENT '关联的任务ID',
+  `user_id` INT(11) DEFAULT NULL COMMENT '用户ID',
+  `app_key` VARCHAR(50) DEFAULT NULL COMMENT '应用标识',
+  
+  -- 会话统计
+  `page_views` INT(11) DEFAULT 0 COMMENT '页面浏览次数',
+  `click_count` INT(11) DEFAULT 0 COMMENT '点击次数',
+  `image_exposures` INT(11) DEFAULT 0 COMMENT '图片曝光次数',
+  `total_events` INT(11) DEFAULT 0 COMMENT '总事件数',
+  
+  -- 会话时长
+  `session_start` BIGINT(20) DEFAULT NULL COMMENT '会话开始时间戳',
+  `session_end` BIGINT(20) DEFAULT NULL COMMENT '会话结束时间戳',
+  `session_duration` INT(11) DEFAULT NULL COMMENT '会话时长(ms)',
+  
+  -- 设备信息（冗余存储，便于查询）
+  `device_type` VARCHAR(20) DEFAULT NULL COMMENT '设备类型',
+  `os_type` VARCHAR(50) DEFAULT NULL COMMENT '操作系统',
+  `browser_type` VARCHAR(50) DEFAULT NULL COMMENT '浏览器类型',
+  `ip_address` VARCHAR(50) DEFAULT NULL COMMENT 'IP地址',
+  
+  -- 时间戳
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  `updated_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
+  
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uk_session_id` (`session_id`),
+  KEY `idx_task_id` (`task_id`),
+  KEY `idx_user_id` (`user_id`),
+  KEY `idx_app_key` (`app_key`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='会话汇总表';

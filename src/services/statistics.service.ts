@@ -5,12 +5,26 @@ import {
   UserPoints,
   PointsLog,
   UserSigninRecord,
-  UserAdRecord
-} from '../models';
-import { Op } from 'sequelize';
-import sequelize from '../config/database';
+  UserAdRecord,
+  App,
+} from "../models";
+import { Op } from "sequelize";
+import sequelize from "../config/database";
 
 class StatisticsService {
+  /**
+   * 辅助方法：获取正确的日期范围（包含结束日期的全天）
+   */
+  private getDateRange(startDate: string, endDate: string) {
+    const start = new Date(startDate);
+    start.setHours(0, 0, 0, 0);
+
+    const end = new Date(endDate);
+    end.setHours(23, 59, 59, 999);
+
+    return { start, end };
+  }
+
   /**
    * 获取积分墙总览数据
    */
@@ -19,65 +33,115 @@ class StatisticsService {
 
     const dateWhere: any = {};
     if (startDate && endDate) {
+      const { start, end } = this.getDateRange(startDate, endDate);
       dateWhere.createdAt = {
-        [Op.between]: [new Date(startDate), new Date(endDate)]
+        [Op.between]: [start, end],
       };
     }
 
-    // 总用户数
-    const totalUsers = await UserPoints.count();
+    // 总任务数（启用的任务）
+    const totalTasks = await Task.count({
+      where: { status: 1 },
+    });
 
     // 活跃用户数(有积分变动记录的用户)
     const activeUsers = await PointsLog.count({
       where: dateWhere,
       distinct: true,
-      col: 'userId'
+      col: "userId",
     });
 
     // 发放总积分
-    const totalPointsEarned = await PointsLog.sum('changeAmount', {
-      where: {
-        ...dateWhere,
-        changeType: 'earn',
-        changeAmount: { [Op.gt]: 0 }
-      }
-    }) || 0;
-
-    // 消费总积分
-    const totalPointsUsed = await PointsLog.sum('changeAmount', {
-      where: {
-        ...dateWhere,
-        changeType: 'use',
-        changeAmount: { [Op.lt]: 0 }
-      }
-    }) || 0;
+    const totalPoints =
+      (await PointsLog.sum("changeAmount", {
+        where: {
+          ...dateWhere,
+          changeType: "earn",
+          changeAmount: { [Op.gt]: 0 },
+        },
+      })) || 0;
 
     // 任务完成总次数
-    const totalTasksCompleted = await UserTaskRecord.count({
+    const completedTasks = await UserTaskRecord.count({
       where: {
         ...dateWhere,
-        status: 1
+        status: 1,
+      },
+    });
+
+    // 计算趋势（相比上周）
+    let tasksTrend = 0;
+    let completedTrend = 0;
+    let pointsTrend = 0;
+    let usersTrend = 0;
+
+    if (startDate && endDate) {
+      // 计算上一周的日期范围
+      const start = new Date(startDate);
+      const end = new Date(endDate);
+      const diff = end.getTime() - start.getTime();
+      const lastStart = new Date(start.getTime() - diff);
+      const lastEnd = new Date(end.getTime() - diff);
+
+      const lastDateWhere = {
+        createdAt: {
+          [Op.between]: [lastStart, lastEnd],
+        },
+      };
+
+      // 上周数据
+      const lastCompletedTasks = await UserTaskRecord.count({
+        where: {
+          ...lastDateWhere,
+          status: 1,
+        },
+      });
+
+      const lastTotalPoints =
+        (await PointsLog.sum("changeAmount", {
+          where: {
+            ...lastDateWhere,
+            changeType: "earn",
+            changeAmount: { [Op.gt]: 0 },
+          },
+        })) || 0;
+
+      const lastActiveUsers = await PointsLog.count({
+        where: lastDateWhere,
+        distinct: true,
+        col: "userId",
+      });
+
+      // 计算趋势百分比
+      if (lastCompletedTasks > 0) {
+        completedTrend = Number(
+          (
+            ((completedTasks - lastCompletedTasks) / lastCompletedTasks) *
+            100
+          ).toFixed(1)
+        );
       }
-    });
-
-    // 签到总次数
-    const totalSignins = await UserSigninRecord.count({
-      where: dateWhere
-    });
-
-    // 广告观看总次数
-    const totalAdWatches = await UserAdRecord.count({
-      where: dateWhere
-    });
+      if (lastTotalPoints > 0) {
+        pointsTrend = Number(
+          (((totalPoints - lastTotalPoints) / lastTotalPoints) * 100).toFixed(1)
+        );
+      }
+      if (lastActiveUsers > 0) {
+        usersTrend = Number(
+          (((activeUsers - lastActiveUsers) / lastActiveUsers) * 100).toFixed(1)
+        );
+      }
+    }
 
     return {
-      totalUsers,
+      totalTasks,
+      completedTasks,
+      totalPoints: Math.abs(totalPoints),
       activeUsers,
-      totalPointsEarned: Math.abs(totalPointsEarned),
-      totalPointsUsed: Math.abs(totalPointsUsed),
-      totalTasksCompleted,
-      totalSignins,
-      totalAdWatches
+      tasksTrend,
+      completedTrend,
+      pointsTrend,
+      usersTrend,
     };
   }
 
@@ -85,19 +149,13 @@ class StatisticsService {
    * 获取任务统计数据
    */
   async getTaskStatistics(params: any) {
-    const {
-      page = 1,
-      pageSize = 10,
-      taskId,
-      startDate,
-      endDate
-    } = params;
+    const { page = 1, pageSize = 10, taskId, startDate, endDate } = params;
 
     const where: any = {};
     if (taskId) where.taskId = taskId;
     if (startDate && endDate) {
       where.date = {
-        [Op.between]: [new Date(startDate), new Date(endDate)]
+        [Op.between]: [new Date(startDate), new Date(endDate)],
       };
     }
 
@@ -106,32 +164,36 @@ class StatisticsService {
       include: [
         {
           model: Task,
-          as: 'task',
-          attributes: ['id', 'title', 'rewardPoints']
-        }
+          as: "task",
+          attributes: ["id", "title", "rewardPoints"],
+        },
       ],
-      order: [['date', 'DESC']],
+      order: [["date", "DESC"]],
       limit: pageSize,
-      offset: (page - 1) * pageSize
+      offset: (page - 1) * pageSize,
     });
 
     // 计算汇总数据
     const summary: any = await TaskStatistic.findOne({
       where,
       attributes: [
-        [sequelize.fn('SUM', sequelize.col('start_count')), 'totalStarts'],
-        [sequelize.fn('SUM', sequelize.col('complete_count')), 'totalCompletes'],
-        [sequelize.fn('SUM', sequelize.col('total_points')), 'totalPoints']
+        [sequelize.fn("SUM", sequelize.col("start_count")), "totalStarts"],
+        [
+          sequelize.fn("SUM", sequelize.col("complete_count")),
+          "totalCompletes",
+        ],
+        [sequelize.fn("SUM", sequelize.col("total_points")), "totalPoints"],
       ],
-      raw: true
+      raw: true,
     });
 
     return {
-      list: rows.map(row => ({
+      list: rows.map((row) => ({
         ...row.toJSON(),
-        completeRate: row.startCount > 0
-          ? ((row.completeCount / row.startCount) * 100).toFixed(2)
-          : '0.00'
+        completeRate:
+          row.startCount > 0
+            ? ((row.completeCount / row.startCount) * 100).toFixed(2)
+            : "0.00",
       })),
       total: count,
       page,
@@ -140,10 +202,15 @@ class StatisticsService {
         totalStarts: parseInt(summary?.totalStarts) || 0,
         totalCompletes: parseInt(summary?.totalCompletes) || 0,
         totalPoints: parseInt(summary?.totalPoints) || 0,
-        avgCompleteRate: summary && parseInt(summary.totalStarts) > 0
-          ? ((parseInt(summary.totalCompletes) / parseInt(summary.totalStarts)) * 100).toFixed(2)
-          : '0.00'
-      }
+        avgCompleteRate:
+          summary && parseInt(summary.totalStarts) > 0
+            ? (
+                (parseInt(summary.totalCompletes) /
+                  parseInt(summary.totalStarts)) *
+                100
+              ).toFixed(2)
+            : "0.00",
+      },
     };
   }
 
@@ -151,19 +218,36 @@ class StatisticsService {
    * 获取任务趋势数据
    */
   async getTaskTrend(params: any) {
-    const { taskId, days = 30 } = params;
+    const {
+      taskId,
+      days = 30,
+      startDate: startDateParam,
+      endDate: endDateParam,
+    } = params;
 
-    const endDate = new Date();
-    const startDate = new Date();
-    startDate.setDate(startDate.getDate() - days);
+    let endDate: Date;
+    let startDate: Date;
+
+    // 如果提供了日期范围，使用日期范围；否则使用days参数
+    if (startDateParam && endDateParam) {
+      const range = this.getDateRange(startDateParam, endDateParam);
+      startDate = range.start;
+      endDate = range.end;
+    } else {
+      endDate = new Date();
+      endDate.setHours(23, 59, 59, 999);
+      startDate = new Date();
+      startDate.setDate(startDate.getDate() - days);
+      startDate.setHours(0, 0, 0, 0);
+    }
 
     const where: any = {
       date: {
         [Op.between]: [
-          startDate.toISOString().split('T')[0],
-          endDate.toISOString().split('T')[0]
-        ]
-      }
+          startDate.toISOString().split("T")[0],
+          endDate.toISOString().split("T")[0],
+        ],
+      },
     };
 
     if (taskId) where.taskId = taskId;
@@ -171,59 +255,97 @@ class StatisticsService {
     const statistics = await TaskStatistic.findAll({
       where,
       attributes: [
-        'date',
-        [sequelize.fn('SUM', sequelize.col('start_count')), 'starts'],
-        [sequelize.fn('SUM', sequelize.col('complete_count')), 'completes'],
-        [sequelize.fn('SUM', sequelize.col('total_points')), 'points'],
-        [sequelize.fn('SUM', sequelize.col('unique_users')), 'users']
+        "date",
+        [sequelize.fn("SUM", sequelize.col("start_count")), "starts"],
+        [sequelize.fn("SUM", sequelize.col("complete_count")), "completes"],
+        [sequelize.fn("SUM", sequelize.col("total_points")), "points"],
+        [sequelize.fn("SUM", sequelize.col("unique_users")), "users"],
       ],
-      group: ['date'],
-      order: [['date', 'ASC']],
-      raw: true
+      group: ["date"],
+      order: [["date", "ASC"]],
+      raw: true,
     });
 
-    return statistics.map((stat: any) => ({
-      date: stat.date,
-      starts: parseInt(stat.starts) || 0,
-      completes: parseInt(stat.completes) || 0,
-      points: parseInt(stat.points) || 0,
-      users: parseInt(stat.users) || 0,
-      completeRate: stat.starts > 0
-        ? ((parseInt(stat.completes) / parseInt(stat.starts)) * 100).toFixed(2)
-        : '0.00'
-    }));
+    // 转换为前端需要的格式
+    const dates: string[] = [];
+    const startCounts: number[] = [];
+    const completeCounts: number[] = [];
+
+    statistics.forEach((stat: any) => {
+      dates.push(stat.date);
+      startCounts.push(parseInt(stat.starts) || 0);
+      completeCounts.push(parseInt(stat.completes) || 0);
+    });
+
+    return {
+      dates,
+      startCounts,
+      completeCounts,
+    };
   }
 
   /**
    * 获取积分趋势数据
    */
   async getPointsTrend(params: any) {
-    const { days = 30 } = params;
+    const {
+      days = 30,
+      startDate: startDateParam,
+      endDate: endDateParam,
+    } = params;
 
-    const endDate = new Date();
-    const startDate = new Date();
-    startDate.setDate(startDate.getDate() - days);
+    let endDate: Date;
+    let startDate: Date;
+
+    // 如果提供了日期范围，使用日期范围；否则使用days参数
+    if (startDateParam && endDateParam) {
+      const range = this.getDateRange(startDateParam, endDateParam);
+      startDate = range.start;
+      endDate = range.end;
+    } else {
+      endDate = new Date();
+      endDate.setHours(23, 59, 59, 999);
+      startDate = new Date();
+      startDate.setDate(startDate.getDate() - days);
+      startDate.setHours(0, 0, 0, 0);
+    }
+
+    console.log("📊 积分趋势查询参数:", {
+      startDate,
+      endDate,
+      days,
+      startDateParam,
+      endDateParam,
+    });
 
     const logs = await PointsLog.findAll({
       where: {
         createdAt: {
-          [Op.between]: [startDate, endDate]
-        }
+          [Op.between]: [startDate, endDate],
+        },
       },
       attributes: [
-        [sequelize.fn('DATE', sequelize.col('created_at')), 'date'],
-        'changeType',
-        [sequelize.fn('SUM', sequelize.col('change_amount')), 'amount'],
-        [sequelize.fn('COUNT', sequelize.fn('DISTINCT', sequelize.col('user_id'))), 'users']
+        [sequelize.fn("DATE", sequelize.col("created_at")), "date"],
+        "changeType",
+        [sequelize.fn("SUM", sequelize.col("change_amount")), "amount"],
+        [
+          sequelize.fn(
+            "COUNT",
+            sequelize.fn("DISTINCT", sequelize.col("user_id"))
+          ),
+          "users",
+        ],
       ],
-      group: [sequelize.fn('DATE', sequelize.col('created_at')), 'changeType'],
-      order: [[sequelize.fn('DATE', sequelize.col('created_at')), 'ASC']],
-      raw: true
+      group: [sequelize.fn("DATE", sequelize.col("created_at")), "changeType"],
+      order: [[sequelize.fn("DATE", sequelize.col("created_at")), "ASC"]],
+      raw: true,
     });
+
+    console.log("📊 查询到的原始数据:", logs);
 
     // 按日期组织数据
     const dataMap = new Map();
-    
+
     logs.forEach((log: any) => {
       const date = log.date;
       if (!dataMap.has(date)) {
@@ -231,22 +353,38 @@ class StatisticsService {
           date,
           earned: 0,
           used: 0,
-          activeUsers: 0
+          activeUsers: 0,
         });
       }
 
       const data = dataMap.get(date);
-      if (log.changeType === 'earn') {
+      if (log.changeType === "earn") {
         data.earned = Math.abs(parseInt(log.amount));
         data.activeUsers += parseInt(log.users);
-      } else if (log.changeType === 'use') {
+      } else if (log.changeType === "use") {
         data.used = Math.abs(parseInt(log.amount));
       }
     });
 
-    return Array.from(dataMap.values()).sort((a, b) =>
-      new Date(a.date).getTime() - new Date(b.date).getTime()
+    // 转换为前端需要的格式
+    const sortedData = Array.from(dataMap.values()).sort(
+      (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime()
     );
+
+    const dates: string[] = [];
+    const points: number[] = [];
+
+    sortedData.forEach((item) => {
+      dates.push(item.date);
+      points.push(item.earned); // 发放积分
+    });
+
+    console.log("📊 返回给前端的数据:", { dates, points });
+
+    return {
+      dates,
+      points,
+    };
   }
 
   /**
@@ -256,36 +394,104 @@ class StatisticsService {
     const { startDate, endDate } = params;
 
     const where: any = {
-      changeType: 'earn',
-      changeAmount: { [Op.gt]: 0 }
+      changeType: "earn",
+      changeAmount: { [Op.gt]: 0 },
+      sourceType: "task", // 只统计任务类型的积分
     };
 
     if (startDate && endDate) {
+      const { start, end } = this.getDateRange(startDate, endDate);
+
       where.createdAt = {
-        [Op.between]: [new Date(startDate), new Date(endDate)]
+        [Op.between]: [start, end],
       };
+
+      console.log("📅 积分来源查询日期范围:", {
+        startDate,
+        endDate,
+        start: start.toISOString(),
+        end: end.toISOString(),
+      });
     }
 
+    // 按任务分组统计积分
     const distribution = await PointsLog.findAll({
       where,
       attributes: [
-        'sourceType',
-        [sequelize.fn('SUM', sequelize.col('change_amount')), 'totalPoints'],
-        [sequelize.fn('COUNT', sequelize.col('id')), 'count']
+        "sourceId",
+        [sequelize.fn("SUM", sequelize.col("change_amount")), "totalPoints"],
+        [sequelize.fn("COUNT", sequelize.col("id")), "count"],
       ],
-      group: ['sourceType'],
-      order: [[sequelize.fn('SUM', sequelize.col('change_amount')), 'DESC']],
-      raw: true
+      group: ["sourceId"],
+      order: [[sequelize.fn("SUM", sequelize.col("change_amount")), "DESC"]],
+      raw: true,
     });
 
-    const total = distribution.reduce((sum, item: any) => sum + parseInt(item.totalPoints), 0);
+    console.log("📊 积分来源原始数据:", distribution);
 
-    return distribution.map((item: any) => ({
-      sourceType: item.sourceType,
-      totalPoints: parseInt(item.totalPoints),
-      count: parseInt(item.count),
-      percentage: total > 0 ? ((parseInt(item.totalPoints) / total) * 100).toFixed(2) : '0.00'
-    }));
+    // 获取任务信息（包含APP信息）
+    const taskIds = distribution
+      .map((item: any) => item.sourceId)
+      .filter((id) => id != null);
+
+    if (taskIds.length === 0) {
+      console.log("⚠️ 没有找到任务ID");
+      return [];
+    }
+
+    const tasks = await Task.findAll({
+      where: {
+        id: { [Op.in]: taskIds },
+      },
+      attributes: ["id", "title", "icon", "appId"],
+      include: [
+        {
+          model: App,
+          as: "app",
+          attributes: ["id", "name", "icon_url", "platform"],
+          required: false,
+        },
+      ],
+      raw: false,
+    });
+
+    console.log("📊 任务信息（含APP）:", JSON.stringify(tasks, null, 2));
+
+    const taskMap = new Map();
+    tasks.forEach((task: any) => {
+      const taskData = task.toJSON ? task.toJSON() : task;
+      taskMap.set(taskData.id, taskData);
+    });
+
+    const total = distribution.reduce(
+      (sum, item: any) => sum + parseInt(item.totalPoints),
+      0
+    );
+
+    const result = distribution.map((item: any) => {
+      const task = taskMap.get(item.sourceId);
+      const app = task?.app;
+
+      return {
+        name: task ? task.title : `任务${item.sourceId}`,
+        value: parseInt(item.totalPoints),
+        count: parseInt(item.count),
+        icon: task?.icon || "",
+        taskId: item.sourceId,
+        percentage:
+          total > 0
+            ? ((parseInt(item.totalPoints) / total) * 100).toFixed(2)
+            : "0.00",
+        // APP维度信息
+        appId: task?.appId || null,
+        appName: app?.name || "未关联APP",
+        appIcon: app?.icon_url || "",
+        appPlatform: app?.platform || "",
+      };
+    });
+    console.log("📊 积分来源返回数据（含APP维度）:", result);
+
+    return result;
   }
 
   /**
@@ -297,7 +503,7 @@ class StatisticsService {
     const dateWhere: any = {};
     if (startDate && endDate) {
       dateWhere.createdAt = {
-        [Op.between]: [new Date(startDate), new Date(endDate)]
+        [Op.between]: [new Date(startDate), new Date(endDate)],
       };
     }
 
@@ -305,46 +511,53 @@ class StatisticsService {
     const taskUsers = await UserTaskRecord.count({
       where: dateWhere,
       distinct: true,
-      col: 'userId'
+      col: "userId",
     });
 
     // 签到用户数
     const signinUsers = await UserSigninRecord.count({
       where: dateWhere,
       distinct: true,
-      col: 'userId'
+      col: "userId",
     });
 
     // 广告观看用户数
     const adUsers = await UserAdRecord.count({
       where: dateWhere,
       distinct: true,
-      col: 'userId'
+      col: "userId",
     });
 
     // 人均完成任务数
-    const avgTasksPerUser = taskUsers > 0
-      ? (await UserTaskRecord.count({ where: { ...dateWhere, status: 1 } }) / taskUsers).toFixed(2)
-      : '0.00';
+    const avgTasksPerUser =
+      taskUsers > 0
+        ? (
+            (await UserTaskRecord.count({
+              where: { ...dateWhere, status: 1 },
+            })) / taskUsers
+          ).toFixed(2)
+        : "0.00";
 
     // 人均获得积分
-    const totalEarned = await PointsLog.sum('changeAmount', {
-      where: {
-        ...dateWhere,
-        changeType: 'earn',
-        changeAmount: { [Op.gt]: 0 }
-      }
-    }) || 0;
-    
+    const totalEarned =
+      (await PointsLog.sum("changeAmount", {
+        where: {
+          ...dateWhere,
+          changeType: "earn",
+          changeAmount: { [Op.gt]: 0 },
+        },
+      })) || 0;
+
     const activeUsers = await PointsLog.count({
       where: dateWhere,
       distinct: true,
-      col: 'userId'
+      col: "userId",
     });
 
-    const avgPointsPerUser = activeUsers > 0
-      ? (Math.abs(totalEarned) / activeUsers).toFixed(2)
-      : '0.00';
+    const avgPointsPerUser =
+      activeUsers > 0
+        ? (Math.abs(totalEarned) / activeUsers).toFixed(2)
+        : "0.00";
 
     return {
       taskUsers,
@@ -352,7 +565,7 @@ class StatisticsService {
       adUsers,
       avgTasksPerUser,
       avgPointsPerUser,
-      activeUsers
+      activeUsers,
     };
   }
 
@@ -367,39 +580,49 @@ class StatisticsService {
     const where: any = {};
     if (startDate && endDate) {
       where.date = {
-        [Op.between]: [new Date(startDate), new Date(endDate)]
+        [Op.between]: [new Date(startDate), new Date(endDate)],
       };
     }
 
     const tasks = await TaskStatistic.findAll({
       where,
       attributes: [
-        'taskId',
-        [sequelize.fn('SUM', sequelize.col('complete_count')), 'totalCompletes'],
-        [sequelize.fn('SUM', sequelize.col('unique_users')), 'totalUsers']
+        "taskId",
+        [
+          sequelize.fn("SUM", sequelize.col("complete_count")),
+          "totalCompletes",
+        ],
+        [sequelize.fn("SUM", sequelize.col("unique_users")), "totalUsers"],
       ],
       include: [
         {
           model: Task,
-          as: 'task',
-          attributes: ['id', 'title', 'icon', 'rewardPoints']
-        }
+          as: "task",
+          attributes: ["id", "title", "icon", "rewardPoints"],
+        },
       ],
-      group: ['taskId'],
-      order: [[sequelize.fn('SUM', sequelize.col('complete_count')), 'DESC']],
+      group: ["taskId"],
+      order: [[sequelize.fn("SUM", sequelize.col("complete_count")), "DESC"]],
       limit,
-      raw: true
+      raw: true,
     });
 
-    return tasks.map((task: any, index: number) => ({
-      rank: index + 1,
-      taskId: task.taskId,
-      title: task['task.title'],
-      icon: task['task.icon'],
-      rewardPoints: task['task.rewardPoints'],
-      totalCompletes: parseInt(task.totalCompletes) || 0,
-      totalUsers: parseInt(task.totalUsers) || 0
-    }));
+    return tasks.map((task: any, index: number) => {
+      const completeCount = parseInt(task.totalCompletes) || 0;
+      const rewardPoints = parseInt(task["task.rewardPoints"]) || 0;
+      const totalPoints = completeCount * rewardPoints; // 计算发放积分总数
+
+      return {
+        rank: index + 1,
+        taskId: task.taskId,
+        title: task["task.title"],
+        icon: task["task.icon"],
+        completeCount, // 完成次数（前端期望的字段名）
+        totalPoints, // 发放积分总数（前端期望的字段名）
+        rewardPoints, // 单次奖励积分
+        totalUsers: parseInt(task.totalUsers) || 0,
+      };
+    });
   }
 }
 

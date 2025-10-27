@@ -1,0 +1,69 @@
+### 测试任务token生成和验证接口
+
+### 变量定义
+@baseUrl = http://localhost:3000/api
+@channel = CS001
+@userId = 55
+@taskId = 1
+
+### 1. 生成任务token
+# POST {{baseUrl}}/offerwall/tasks/generate-token
+# Content-Type: application/json
+#
+# 需要添加签名参数：
+# - channel: CS001
+# - userId: 用户ID
+# - taskId: 任务ID
+# - time: 当前时间戳
+# - sign: md5(channel=CS001&taskId=1&time=1234567890&userId=55+app_secret)
+
+POST {{baseUrl}}/offerwall/tasks/generate-token
+Content-Type: application/json
+
+{
+  "channel": "{{channel}}",
+  "userId": "{{userId}}",
+  "taskId": {{taskId}},
+  "time": 1730000000000,
+  "sign": "生成的签名"
+}
+
+### 说明：
+# 签名生成步骤：
+# 1. 按字典序排列参数（除sign外）：channel=CS001&taskId=1&time=1730000000000&userId=55
+# 2. 拼接 app_secret：channel=CS001&taskId=1&time=1730000000000&userId=55+804c73bec6c891128b7059b22da5f2a9faf4b93e056ff33db26fd527161d2512
+# 3. 计算MD5
+
+### 2. 使用Node.js生成正确的签名
+# 在终端执行以下命令生成签名：
+# node -e "const crypto = require('crypto'); const params = {channel: 'CS001', userId: '55', taskId: 1, time: 1730000000000}; const keys = Object.keys(params).sort(); const str = keys.map(k => k+'='+params[k]).join('&'); const sign = crypto.createHash('md5').update(str + '804c73bec6c891128b7059b22da5f2a9faf4b93e056ff33db26fd527161d2512').digest('hex'); console.log('签名字符串:', str); console.log('签名:', sign);"
+
+### 3. 验证任务完成（需要先获取token）
+POST {{baseUrl}}/offerwall/tasks/verify-complete
+Content-Type: application/json
+
+{
+  "channel": "{{channel}}",
+  "userId": "{{userId}}",
+  "token": "从上一步获取的token",
+  "time": 1730000000000,
+  "sign": "生成的签名"
+}
+
+### 测试流程说明
+# 
+# 1. 用户点击"去完成"按钮
+#    → 前端调用 generateTaskToken(taskId)
+#    → 前端自动添加 userId, channel, time, sign
+#    → 后端验证签名
+#    → 后端生成 token = md5(userId=55&task_id=1&time=xxx&app_secret=xxx)
+#    → 返回 token 给前端
+#
+# 2. 前端保存 token 并跳转到 H5 任务页面
+#    → localStorage.setItem('currentTaskToken', token)
+#
+# 3. 用户完成任务返回 APP
+#    → 前端调用 verifyTaskComplete(token)
+#    → 后端验证 token、时间差（15秒-5分钟）
+#    → 发放奖励到用户账户
+#    → 返回奖励信息
