@@ -10,6 +10,22 @@ import {
 } from "../models";
 import { Op } from "sequelize";
 import sequelize from "../config/database";
+import mysql from "mysql2/promise";
+import dotenv from "dotenv";
+
+dotenv.config();
+
+// 创建MySQL连接池（用于原生SQL查询）
+const pool = mysql.createPool({
+  host: process.env.DB_HOST || "localhost",
+  port: parseInt(process.env.DB_PORT || "3306"),
+  user: process.env.DB_USER || "root",
+  password: process.env.DB_PASSWORD || "13249709366",
+  database: process.env.DB_NAME || "jifen",
+  waitForConnections: true,
+  connectionLimit: 10,
+  queueLimit: 0,
+});
 
 class StatisticsService {
   /**
@@ -241,47 +257,52 @@ class StatisticsService {
       startDate.setHours(0, 0, 0, 0);
     }
 
-    const where: any = {
-      date: {
-        [Op.between]: [
-          startDate.toISOString().split("T")[0],
-          endDate.toISOString().split("T")[0],
-        ],
-      },
-    };
+    // ✅ 直接从 analytics_page_views 表查询实时数据
+    const connection = await pool.getConnection();
 
-    if (taskId) where.taskId = taskId;
+    try {
+      let sql = `
+        SELECT 
+          DATE(created_at) as date,
+          ${taskId ? "task_id," : ""}
+          COUNT(*) as start_count,
+          SUM(CASE WHEN stay_duration >= 15000 THEN 1 ELSE 0 END) as complete_count
+        FROM analytics_page_views
+        WHERE task_id IS NOT NULL
+          AND created_at >= ?
+          AND created_at <= ?
+          ${taskId ? "AND task_id = ?" : ""}
+        GROUP BY DATE(created_at) ${taskId ? ", task_id" : ""}
+        ORDER BY date ASC
+      `;
 
-    const statistics = await TaskStatistic.findAll({
-      where,
-      attributes: [
-        "date",
-        [sequelize.fn("SUM", sequelize.col("start_count")), "starts"],
-        [sequelize.fn("SUM", sequelize.col("complete_count")), "completes"],
-        [sequelize.fn("SUM", sequelize.col("total_points")), "points"],
-        [sequelize.fn("SUM", sequelize.col("unique_users")), "users"],
-      ],
-      group: ["date"],
-      order: [["date", "ASC"]],
-      raw: true,
-    });
+      const sqlParams = [startDate, endDate];
+      if (taskId) sqlParams.push(taskId);
 
-    // 转换为前端需要的格式
-    const dates: string[] = [];
-    const startCounts: number[] = [];
-    const completeCounts: number[] = [];
+      const [statistics]: any = await connection.query(sql, sqlParams);
 
-    statistics.forEach((stat: any) => {
-      dates.push(stat.date);
-      startCounts.push(parseInt(stat.starts) || 0);
-      completeCounts.push(parseInt(stat.completes) || 0);
-    });
+      // 转换为前端需要的格式
+      const dates: string[] = [];
+      const startCounts: number[] = [];
+      const completeCounts: number[] = [];
 
-    return {
-      dates,
-      startCounts,
-      completeCounts,
-    };
+      statistics.forEach((stat: any) => {
+        dates.push(stat.date);
+        startCounts.push(parseInt(stat.start_count) || 0);
+        completeCounts.push(parseInt(stat.complete_count) || 0);
+      });
+
+      return {
+        dates,
+        startCounts,
+        completeCounts,
+      };
+    } catch (error) {
+      console.error("[StatisticsService] 获取任务趋势失败:", error);
+      throw error;
+    } finally {
+      connection.release();
+    }
   }
 
   /**

@@ -11,6 +11,8 @@ import { testConnection, syncDatabase } from "./config/database";
 import { errorHandler } from "./middleware/error.middleware";
 import router from "./routes";
 import analyticsRouter from "./routes/analytics.route";
+import adRevenueRouter from "./routes/adRevenue.routes";
+import syncControlRouter from "./routes/syncControl.routes";
 import { initDatabase } from "./utils/init";
 
 const app = new Koa();
@@ -41,6 +43,14 @@ app.use(router.allowedMethods());
 // 数据分析路由
 app.use(analyticsRouter.routes());
 app.use(analyticsRouter.allowedMethods());
+
+// 广告收益路由
+app.use(adRevenueRouter.routes());
+app.use(adRevenueRouter.allowedMethods());
+
+// 同步服务控制路由
+app.use(syncControlRouter.routes());
+app.use(syncControlRouter.allowedMethods());
 
 // 启动服务器
 const start = async () => {

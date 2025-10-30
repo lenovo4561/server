@@ -19,7 +19,8 @@ const pool = mysql.createPool({
 });
 
 /**
- * 生成回调签名（与 film 项目签名方式保持一致）
+ * 生成回调签名（使用 app_secret, coins, time, userId 四个字段）
+ * 签名方式：md5("app_secret={value}&coins={value}&time={value}&userId={value}" + app_secret)
  * @param params 参数对象
  * @param appSecret 应用密钥
  * @returns 签名字符串
@@ -28,15 +29,22 @@ function generateCallbackSignature(
   params: Record<string, any>,
   appSecret: string
 ): string {
-  // 将参数按字典序排列（排除 sign 字段）
-  const keys = Object.keys(params)
-    .filter((key) => key !== "sign")
-    .sort();
+  // 提取用于签名的字段：coins(金币数量), time(时间戳), userId(用户ID)
+  const { coins, time, userId } = params;
+  const signParams: Record<string, any> = {
+    app_secret: appSecret,
+    coins,
+    time,
+    userId,
+  };
+
+  // 将参数按字典序排列
+  const keys = Object.keys(signParams).sort();
 
   // 生成签名字符串
-  const signString = keys.map((key) => `${key}=${params[key]}`).join("&");
+  const signString = keys.map((key) => `${key}=${signParams[key]}`).join("&");
 
-  // 计算签名：md5(签名字符串 + 密钥)
+  // 计算签名：md5(签名字符串 + app_secret)
   const sign = crypto
     .createHash("md5")
     .update(signString + appSecret)
@@ -242,6 +250,10 @@ class TaskTokenService {
     // 4. 验证时间差是否大于15秒
     if (timeDiff < 15) {
       console.log(`[TaskToken] 时间不足: 需要15秒，当前${timeDiff}秒`);
+
+      // 记录任务开始行为到 analytics_page_views (用于统计"开始次数")
+      await this.recordTaskStart(userId, taskId, timeDiff);
+
       return {
         success: false,
         waiting: true,
@@ -487,22 +499,28 @@ class TaskTokenService {
         try {
           console.log(`[TaskToken] 🔔 开始调用客户端回调接口: ${callbackUrl}`);
 
-          // 准备回调参数（与 film 项目签名方式保持一致）
+          // 准备回调参数（不包含 channel 和 time 字段）
           const callbackParams = {
-            channel: app.app_key, // 使用 channel 字段（与 film 项目一致）
-            time: callbackTimestamp,
+            appKey: app.app_key, // 使用 appKey 字段用于查找 app_secret
             userId: userId.toString(),
+            coins: rewardPoints,
+            timestamp: callbackTimestamp, // 时间戳用于验证，但不直接参与签名字段名
+            timezone: "Asia/Shanghai", // 时区信息
+            // 其他业务字段（不参与签名）
             taskId: taskId.toString(),
             orderId,
-            coins: rewardPoints,
             totalCount: task.total_count || 0,
             completedCount,
-            timezone: "Asia/Shanghai",
           };
 
-          // 生成签名（md5(参数字符串 + 密钥)）
+          // 生成签名（使用 time 参与签名计算）
+          const signatureParams = {
+            coins: rewardPoints,
+            time: callbackTimestamp,
+            userId: userId.toString(),
+          };
           const sign = generateCallbackSignature(
-            callbackParams,
+            signatureParams,
             app.app_secret
           );
 
@@ -724,6 +742,65 @@ class TaskTokenService {
       // 回滚事务
       await connection.rollback();
       throw error;
+    } finally {
+      connection.release();
+    }
+  }
+
+  /**
+   * 记录任务开始行为（用于统计"开始次数"）
+   * 当用户打开H5页面但停留时间不足15秒时，记录此次打开行为
+   */
+  private async recordTaskStart(
+    userId: string,
+    taskId: number,
+    stayDuration: number
+  ): Promise<void> {
+    const connection = await pool.getConnection();
+
+    try {
+      // 生成会话ID
+      const sessionId = `task_start_${Date.now()}_${Math.random()
+        .toString(36)
+        .substr(2, 9)}`;
+
+      // 记录到 analytics_page_views 表
+      // stay_duration < 15000 表示未完成，用于统计"开始次数"
+      const sql = `
+        INSERT INTO analytics_page_views (
+          session_id, task_id, user_id, app_key,
+          page_url, page_pathname, page_title,
+          device_type, os_type, browser_type,
+          stay_duration, view_time, created_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+      `;
+
+      const params = [
+        sessionId,
+        taskId,
+        userId,
+        "TASK_START_RECORD", // 特殊标记，表示这是任务开始记录
+        "", // page_url
+        "/task/start", // page_pathname
+        "任务开始", // page_title
+        "unknown", // device_type
+        "unknown", // os_type
+        "unknown", // browser_type
+        stayDuration * 1000, // stay_duration (转换为毫秒)
+        Date.now(), // view_time
+      ];
+
+      await connection.query(sql, params);
+
+      console.log(
+        `[TaskToken] ✅ 记录任务开始: userId=${userId}, taskId=${taskId}, stayDuration=${stayDuration}秒`
+      );
+    } catch (error) {
+      console.error(
+        `[TaskToken] ❌ 记录任务开始失败: userId=${userId}, taskId=${taskId}`,
+        error
+      );
+      // 不抛出错误，避免影响主流程
     } finally {
       connection.release();
     }

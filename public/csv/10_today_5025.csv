@@ -1,0 +1,819 @@
+DATE,DOMAIN_NAME,COUNTRY_CODE,COUNTRY_NAME,AD_FORMAT_CODE,AD_UNIT_ID,AD_FORMAT_NAME,AD_UNIT_NAME,AD_CLIENT_ID,IMPRESSIONS,CLICKS,AD_REQUESTS,MATCHED_AD_REQUESTS,IMPRESSIONS_CTR,ESTIMATED_EARNINGS,IMPRESSIONS_RPM
+2025-10-27,bprtb.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,2,0,3,3,0.0000,0.05,25.00
+2025-10-27,bprtb.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,2,0,3,3,0.0000,0.05,25.00
+2025-10-27,bprtb.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,1,0,3,3,0.0000,0.01,10.00
+2025-10-27,bprtb.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,1,0,0,0,0.0000,0.04,40.00
+2025-10-27,bprtb.top,CN,China,ON_PAGE,ca-pub-2710847267323217:5957830530,In-page,bprtb.top_1003_home1,ca-pub-2710847267323217,0,0,4,0,0,0.00,0.00
+2025-10-27,bprtb.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,FR,France,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,bprtb.top,FR,France,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,FR,France,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,0,0,0.0000,0.01,10.00
+2025-10-27,bprtb.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,bprtb.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.05,50.00
+2025-10-27,bprtb.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,1,0,0,0,0.0000,0.04,40.00
+2025-10-27,bprtb.top,NL,Netherlands,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,3,0,3,2,0.0000,0.04,13.33
+2025-10-27,bprtb.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,4,0,2,2,0.0000,0.05,12.50
+2025-10-27,bprtb.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,3,0,4,3,0.0000,0.03,10.00
+2025-10-27,bprtb.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,bprtb.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,0,0,0.0000,0.01,10.00
+2025-10-27,bprtb.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,bprtb.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,bprtb.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,bprtb.top,SK,Slovakia,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,1,0,0,0,0.0000,0.01,10.00
+2025-10-27,bprtb.top,SO,Somalia,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,US,United States,ON_PAGE,ca-pub-2710847267323217:3331667199,In-page,bprtb.top_1003_detail2,ca-pub-2710847267323217,6,0,62,6,0.0000,1.02,170.00
+2025-10-27,bprtb.top,US,United States,ON_PAGE,ca-pub-2710847267323217:5957830530,In-page,bprtb.top_1003_home1,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,US,United States,ON_PAGE,ca-pub-2710847267323217:9333968769,In-page,bprtb.top_1003_detail1,ca-pub-2710847267323217,5,0,51,5,0.0000,0.84,168.00
+2025-10-27,bprtb.top,US,United States,ON_PAGE,ca-pub-2710847267323217:9705503858,In-page,bprtb.top_1003_detail3,ca-pub-2710847267323217,5,0,51,5,0.0000,0.99,198.00
+2025-10-27,bprtb.top,VN,Vietnam,ON_PAGE,ca-pub-2710847267323217:5957830530,In-page,bprtb.top_1003_home1,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:1116707671,In-page,cmuaw.top_1005_home5,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:4781438751,In-page,cmuaw.top_1005_home2,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6047237205,In-page,cmuaw.top_1005_home3,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6888727340,In-page,cmuaw.top_1005_home1,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:7243950566,In-page,cmuaw.top_1005_home4,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,GH,Ghana,ON_PAGE,ca-pub-2710847267323217:6047237205,In-page,cmuaw.top_1005_home3,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,GH,Ghana,ON_PAGE,ca-pub-2710847267323217:6888727340,In-page,cmuaw.top_1005_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,cmuaw.top,US,United States,ON_PAGE,ca-pub-2710847267323217:1116707671,In-page,cmuaw.top_1005_home5,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,US,United States,ON_PAGE,ca-pub-2710847267323217:4781438751,In-page,cmuaw.top_1005_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,cmuaw.top,US,United States,ON_PAGE,ca-pub-2710847267323217:7243950566,In-page,cmuaw.top_1005_home4,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,oocgs.top,CN,China,ON_PAGE,ca-pub-2710847267323217:1225337126,In-page,oocgs.top_1005_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,oocgs.top,CN,China,ON_PAGE,ca-pub-2710847267323217:2235984709,In-page,oocgs.top_1005_detail2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,oocgs.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6785603802,In-page,oocgs.top_1005_detail3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,oocgs.top,CN,China,ON_PAGE,ca-pub-2710847267323217:9733564290,In-page,oocgs.top_1005_home1,ca-pub-2710847267323217,2,0,3,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,31,1,31,31,3.2258,0.55,17.74
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,15,1,15,15,6.6667,0.38,25.33
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,31,2,31,31,6.4516,0.58,18.71
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,31,1,31,31,3.2258,0.55,17.74
+2025-10-27,play.iokwu.top,AL,Albania,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,AL,Albania,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,1,2,2,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,AL,Albania,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,AL,Albania,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,AM,Armenia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,AM,Armenia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,AM,Armenia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,AM,Armenia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,AO,Angola,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,5,0,5,5,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,AO,Angola,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,5,0,5,5,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,AO,Angola,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,5,0,5,5,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,AR,Argentina,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,12,0,13,13,0.0000,0.07,5.83
+2025-10-27,play.iokwu.top,AR,Argentina,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,5,1,5,5,20.0000,0.03,6.00
+2025-10-27,play.iokwu.top,AR,Argentina,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,12,1,13,13,8.3333,0.07,5.83
+2025-10-27,play.iokwu.top,AR,Argentina,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,13,0,13,13,0.0000,0.07,5.38
+2025-10-27,play.iokwu.top,AT,Austria,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,41,2,43,43,4.8780,0.84,20.49
+2025-10-27,play.iokwu.top,AT,Austria,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,19,3,19,19,15.7895,0.56,29.47
+2025-10-27,play.iokwu.top,AT,Austria,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,41,1,43,43,2.4390,0.86,20.98
+2025-10-27,play.iokwu.top,AT,Austria,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,41,1,43,43,2.4390,0.96,23.41
+2025-10-27,play.iokwu.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,137,4,140,140,2.9197,3.55,25.91
+2025-10-27,play.iokwu.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,63,4,64,64,6.3492,2.31,36.67
+2025-10-27,play.iokwu.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,136,7,140,140,5.1471,3.58,26.32
+2025-10-27,play.iokwu.top,AU,Australia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,136,3,140,140,2.2059,3.67,26.99
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,BB,Barbados,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,BB,Barbados,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,BB,Barbados,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,BE,Belgium,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,108,6,112,112,5.5556,1.60,14.81
+2025-10-27,play.iokwu.top,BE,Belgium,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,52,3,53,53,5.7692,1.02,19.62
+2025-10-27,play.iokwu.top,BE,Belgium,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,109,5,111,111,4.5872,1.81,16.61
+2025-10-27,play.iokwu.top,BE,Belgium,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,109,3,112,112,2.7523,1.74,15.96
+2025-10-27,play.iokwu.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,8,1,9,9,12.5000,0.07,8.75
+2025-10-27,play.iokwu.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,1,2,2,50.0000,0.03,15.00
+2025-10-27,play.iokwu.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,8,0,8,8,0.0000,0.08,10.00
+2025-10-27,play.iokwu.top,BG,Bulgaria,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,1,9,9,12.5000,0.08,10.00
+2025-10-27,play.iokwu.top,BH,Bahrain,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,1,2,2,50.0000,0.02,10.00
+2025-10-27,play.iokwu.top,BH,Bahrain,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BH,Bahrain,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BH,Bahrain,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,1,2,2,50.0000,0.02,10.00
+2025-10-27,play.iokwu.top,BN,Brunei,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BN,Brunei,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BN,Brunei,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BN,Brunei,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BR,Brazil,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,21,2,23,23,9.5238,0.10,4.76
+2025-10-27,play.iokwu.top,BR,Brazil,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,9,0,9,9,0.0000,0.03,3.33
+2025-10-27,play.iokwu.top,BR,Brazil,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,22,1,23,23,4.5455,0.13,5.91
+2025-10-27,play.iokwu.top,BR,Brazil,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,21,1,23,23,4.7619,0.12,5.71
+2025-10-27,play.iokwu.top,BS,Bahamas,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,BS,Bahamas,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BS,Bahamas,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BS,Bahamas,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,BY,Belarus,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BY,Belarus,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BY,Belarus,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,BY,Belarus,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,191,10,194,194,5.2356,4.47,23.40
+2025-10-27,play.iokwu.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,83,3,84,84,3.6145,2.27,27.35
+2025-10-27,play.iokwu.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,193,9,195,195,4.6632,4.20,21.76
+2025-10-27,play.iokwu.top,CA,Canada,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,192,8,193,193,4.1667,4.78,24.90
+2025-10-27,play.iokwu.top,CG,Congo - Brazzaville,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,CG,Congo - Brazzaville,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,CG,Congo - Brazzaville,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,47,3,48,48,6.3830,1.43,30.43
+2025-10-27,play.iokwu.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,17,1,18,18,5.8824,0.69,40.59
+2025-10-27,play.iokwu.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,47,4,48,48,8.5106,1.49,31.70
+2025-10-27,play.iokwu.top,CH,Switzerland,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,47,3,48,48,6.3830,1.68,35.74
+2025-10-27,play.iokwu.top,CL,Chile,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,CL,Chile,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,CL,Chile,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,CL,Chile,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,CM,Cameroon,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,CM,Cameroon,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,CM,Cameroon,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,CM,Cameroon,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,CN,China,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,CN,China,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,CN,China,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,CO,Colombia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,29,2,29,29,6.8966,0.11,3.79
+2025-10-27,play.iokwu.top,CO,Colombia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,16,2,16,16,12.5000,0.08,5.00
+2025-10-27,play.iokwu.top,CO,Colombia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,29,1,29,29,3.4483,0.13,4.48
+2025-10-27,play.iokwu.top,CO,Colombia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,29,1,29,29,3.4483,0.11,3.79
+2025-10-27,play.iokwu.top,CR,Costa Rica,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,CR,Costa Rica,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,CR,Costa Rica,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,CR,Costa Rica,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,1,2,2,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,CY,Cyprus,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,CY,Cyprus,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,CY,Cyprus,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.04,13.33
+2025-10-27,play.iokwu.top,CY,Cyprus,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,CZ,Czechia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,41,3,41,41,7.3171,0.54,13.17
+2025-10-27,play.iokwu.top,CZ,Czechia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,18,1,18,18,5.5556,0.31,17.22
+2025-10-27,play.iokwu.top,CZ,Czechia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,39,1,41,41,2.5641,0.52,13.33
+2025-10-27,play.iokwu.top,CZ,Czechia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,40,2,41,41,5.0000,0.52,13.00
+2025-10-27,play.iokwu.top,DE,Germany,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,176,9,183,183,5.1136,3.69,20.97
+2025-10-27,play.iokwu.top,DE,Germany,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,74,6,77,77,8.1081,2.52,34.05
+2025-10-27,play.iokwu.top,DE,Germany,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,179,12,184,184,6.7039,4.18,23.35
+2025-10-27,play.iokwu.top,DE,Germany,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,181,7,184,184,3.8674,3.83,21.16
+2025-10-27,play.iokwu.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,27,0,27,27,0.0000,0.48,17.78
+2025-10-27,play.iokwu.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,13,2,13,13,15.3846,0.24,18.46
+2025-10-27,play.iokwu.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,27,3,27,27,11.1111,0.48,17.78
+2025-10-27,play.iokwu.top,DK,Denmark,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,27,1,27,27,3.7037,0.45,16.67
+2025-10-27,play.iokwu.top,DO,Dominican Republic,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,15,1,16,16,6.6667,0.04,2.67
+2025-10-27,play.iokwu.top,DO,Dominican Republic,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,DO,Dominican Republic,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,16,0,16,16,0.0000,0.04,2.50
+2025-10-27,play.iokwu.top,DO,Dominican Republic,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,16,2,16,16,12.5000,0.04,2.50
+2025-10-27,play.iokwu.top,EC,Ecuador,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,EC,Ecuador,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,EC,Ecuador,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,EC,Ecuador,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,EE,Estonia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EE,Estonia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EE,Estonia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,1,1,1,100.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EE,Estonia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,EG,Egypt,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,1,6,6,16.6667,0.02,3.33
+2025-10-27,play.iokwu.top,EG,Egypt,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,EG,Egypt,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,EG,Egypt,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,68,2,71,71,2.9412,0.69,10.15
+2025-10-27,play.iokwu.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,32,4,33,33,12.5000,0.40,12.50
+2025-10-27,play.iokwu.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,68,3,71,71,4.4118,0.72,10.59
+2025-10-27,play.iokwu.top,ES,Spain,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,69,2,72,72,2.8986,0.72,10.43
+2025-10-27,play.iokwu.top,FI,Finland,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,20,2,20,20,10.0000,0.86,43.00
+2025-10-27,play.iokwu.top,FI,Finland,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,9,1,9,9,11.1111,0.43,47.78
+2025-10-27,play.iokwu.top,FI,Finland,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,21,1,21,21,4.7619,0.77,36.67
+2025-10-27,play.iokwu.top,FI,Finland,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,21,0,21,21,0.0000,0.75,35.71
+2025-10-27,play.iokwu.top,FR,France,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,184,10,186,186,5.4348,1.88,10.22
+2025-10-27,play.iokwu.top,FR,France,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,79,7,81,81,8.8608,0.93,11.77
+2025-10-27,play.iokwu.top,FR,France,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,186,9,187,187,4.8387,1.94,10.43
+2025-10-27,play.iokwu.top,FR,France,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,184,8,187,187,4.3478,1.85,10.05
+2025-10-27,play.iokwu.top,GB,United Kingdom,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,379,21,386,386,5.5409,4.74,12.51
+2025-10-27,play.iokwu.top,GB,United Kingdom,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,162,8,164,164,4.9383,2.67,16.48
+2025-10-27,play.iokwu.top,GB,United Kingdom,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,378,19,383,383,5.0265,4.74,12.54
+2025-10-27,play.iokwu.top,GB,United Kingdom,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,379,29,384,384,7.6517,4.64,12.24
+2025-10-27,play.iokwu.top,GE,Georgia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,8,0,8,8,0.0000,0.04,5.00
+2025-10-27,play.iokwu.top,GE,Georgia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,GE,Georgia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,8,0,8,8,0.0000,0.04,5.00
+2025-10-27,play.iokwu.top,GE,Georgia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,0,8,8,0.0000,0.04,5.00
+2025-10-27,play.iokwu.top,GF,French Guiana,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,4,4,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,GF,French Guiana,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,GF,French Guiana,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,1,4,4,33.3333,0.02,6.67
+2025-10-27,play.iokwu.top,GF,French Guiana,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,4,4,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,GI,Gibraltar,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,GI,Gibraltar,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,GI,Gibraltar,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,GP,Guadeloupe,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,1,3,3,33.3333,0.09,30.00
+2025-10-27,play.iokwu.top,GP,Guadeloupe,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.04,40.00
+2025-10-27,play.iokwu.top,GP,Guadeloupe,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.11,36.67
+2025-10-27,play.iokwu.top,GP,Guadeloupe,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,1,3,3,33.3333,0.09,30.00
+2025-10-27,play.iokwu.top,GR,Greece,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,22,2,23,23,9.0909,0.36,16.36
+2025-10-27,play.iokwu.top,GR,Greece,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,11,1,11,11,9.0909,0.21,19.09
+2025-10-27,play.iokwu.top,GR,Greece,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,22,1,23,23,4.5455,0.36,16.36
+2025-10-27,play.iokwu.top,GR,Greece,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,22,1,23,23,4.5455,0.31,14.09
+2025-10-27,play.iokwu.top,GT,Guatemala,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,GT,Guatemala,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,GT,Guatemala,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,GT,Guatemala,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,GY,Guyana,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,5,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,GY,Guyana,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,3,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,GY,Guyana,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,5,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,GY,Guyana,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,1,5,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,HN,Honduras,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,0,8,7,0.0000,0.03,4.29
+2025-10-27,play.iokwu.top,HN,Honduras,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,1,4,4,25.0000,0.02,5.00
+2025-10-27,play.iokwu.top,HN,Honduras,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,8,0,8,8,0.0000,0.02,2.50
+2025-10-27,play.iokwu.top,HN,Honduras,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,2,8,8,25.0000,0.02,2.50
+2025-10-27,play.iokwu.top,HR,Croatia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,3,3,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,HR,Croatia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,2,2,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,HR,Croatia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,3,3,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,HR,Croatia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,3,3,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,HU,Hungary,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,36,2,38,38,5.5556,0.37,10.28
+2025-10-27,play.iokwu.top,HU,Hungary,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,16,1,16,16,6.2500,0.16,10.00
+2025-10-27,play.iokwu.top,HU,Hungary,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,37,1,38,38,2.7027,0.42,11.35
+2025-10-27,play.iokwu.top,HU,Hungary,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,35,2,38,38,5.7143,0.41,11.71
+2025-10-27,play.iokwu.top,ID,Indonesia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,1,4,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,ID,Indonesia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,ID,Indonesia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,ID,Indonesia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,IE,Ireland,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,32,2,33,33,6.2500,0.56,17.50
+2025-10-27,play.iokwu.top,IE,Ireland,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,14,0,16,16,0.0000,0.24,17.14
+2025-10-27,play.iokwu.top,IE,Ireland,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,32,0,33,33,0.0000,0.48,15.00
+2025-10-27,play.iokwu.top,IE,Ireland,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,32,2,33,33,6.2500,0.47,14.69
+2025-10-27,play.iokwu.top,IL,Israel,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,8,0,8,8,0.0000,0.12,15.00
+2025-10-27,play.iokwu.top,IL,Israel,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.07,17.50
+2025-10-27,play.iokwu.top,IL,Israel,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,8,0,8,8,0.0000,0.12,15.00
+2025-10-27,play.iokwu.top,IL,Israel,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,1,8,8,12.5000,0.14,17.50
+2025-10-27,play.iokwu.top,IN,India,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,0,6,6,0.0000,0.02,3.33
+2025-10-27,play.iokwu.top,IN,India,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,IN,India,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,IN,India,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,IQ,Iraq,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,IQ,Iraq,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,IQ,Iraq,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,1,1,1,100.0000,0.00,0.00
+2025-10-27,play.iokwu.top,IT,Italy,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,162,10,171,171,6.1728,1.59,9.81
+2025-10-27,play.iokwu.top,IT,Italy,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,76,3,77,77,3.9474,0.82,10.79
+2025-10-27,play.iokwu.top,IT,Italy,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,163,11,172,172,6.7485,1.71,10.49
+2025-10-27,play.iokwu.top,IT,Italy,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,162,13,172,172,8.0247,1.79,11.05
+2025-10-27,play.iokwu.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,14,2,16,16,14.2857,0.07,5.00
+2025-10-27,play.iokwu.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,8,1,8,8,12.5000,0.03,3.75
+2025-10-27,play.iokwu.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,13,0,14,14,0.0000,0.07,5.38
+2025-10-27,play.iokwu.top,JM,Jamaica,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,13,0,15,15,0.0000,0.07,5.38
+2025-10-27,play.iokwu.top,JO,Jordan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,0,6,6,0.0000,0.01,1.67
+2025-10-27,play.iokwu.top,JO,Jordan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,JO,Jordan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,5,0,6,6,0.0000,0.02,4.00
+2025-10-27,play.iokwu.top,JO,Jordan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,JP,Japan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,16,3,18,18,18.7500,0.38,23.75
+2025-10-27,play.iokwu.top,JP,Japan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,6,0,7,7,0.0000,0.17,28.33
+2025-10-27,play.iokwu.top,JP,Japan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,15,1,18,18,6.6667,0.31,20.67
+2025-10-27,play.iokwu.top,JP,Japan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,16,1,18,18,6.2500,0.36,22.50
+2025-10-27,play.iokwu.top,KE,Kenya,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KE,Kenya,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KE,Kenya,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KH,Cambodia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,18,0,18,18,0.0000,0.04,2.22
+2025-10-27,play.iokwu.top,KH,Cambodia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,7,0,7,7,0.0000,0.02,2.86
+2025-10-27,play.iokwu.top,KH,Cambodia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,18,1,18,18,5.5556,0.04,2.22
+2025-10-27,play.iokwu.top,KH,Cambodia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,18,2,18,18,11.1111,0.05,2.78
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,5,0,5,5,0.0000,0.13,26.00
+2025-10-27,play.iokwu.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,1,3,3,33.3333,0.07,23.33
+2025-10-27,play.iokwu.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,0,6,6,0.0000,0.13,21.67
+2025-10-27,play.iokwu.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,5,1,5,5,20.0000,0.14,28.00
+2025-10-27,play.iokwu.top,KW,Kuwait,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,4,4,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,KW,Kuwait,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,KW,Kuwait,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,1,4,4,25.0000,0.03,7.50
+2025-10-27,play.iokwu.top,KW,Kuwait,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,4,4,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,1,1,1,100.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,LB,Lebanon,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,1,4,4,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,LB,Lebanon,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,1,3,3,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,LB,Lebanon,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,LB,Lebanon,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,4,4,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,LK,Sri Lanka,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,LK,Sri Lanka,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,LK,Sri Lanka,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,LK,Sri Lanka,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,LT,Lithuania,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,10,1,10,10,10.0000,0.24,24.00
+2025-10-27,play.iokwu.top,LT,Lithuania,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.06,20.00
+2025-10-27,play.iokwu.top,LT,Lithuania,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,10,1,10,10,10.0000,0.24,24.00
+2025-10-27,play.iokwu.top,LT,Lithuania,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,10,1,10,10,10.0000,0.23,23.00
+2025-10-27,play.iokwu.top,LU,Luxembourg,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,1,7,7,14.2857,0.14,20.00
+2025-10-27,play.iokwu.top,LU,Luxembourg,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.07,35.00
+2025-10-27,play.iokwu.top,LU,Luxembourg,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,7,0,7,7,0.0000,0.14,20.00
+2025-10-27,play.iokwu.top,LU,Luxembourg,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,7,0,7,7,0.0000,0.13,18.57
+2025-10-27,play.iokwu.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,8,1,8,8,12.5000,0.26,32.50
+2025-10-27,play.iokwu.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.14,35.00
+2025-10-27,play.iokwu.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,8,0,8,8,0.0000,0.23,28.75
+2025-10-27,play.iokwu.top,LV,Latvia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,1,8,8,12.5000,0.23,28.75
+2025-10-27,play.iokwu.top,MA,Morocco,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,0,7,7,0.0000,0.01,1.43
+2025-10-27,play.iokwu.top,MA,Morocco,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,MA,Morocco,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,MA,Morocco,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,MD,Moldova,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,6,0,6,6,0.0000,0.13,21.67
+2025-10-27,play.iokwu.top,MD,Moldova,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,MD,Moldova,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,6,1,6,6,16.6667,0.04,6.67
+2025-10-27,play.iokwu.top,MD,Moldova,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,6,1,6,6,16.6667,0.04,6.67
+2025-10-27,play.iokwu.top,MF,St. Martin,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,MF,St. Martin,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,MF,St. Martin,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,MF,St. Martin,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ML,Mali,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,ML,Mali,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,ML,Mali,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,ML,Mali,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,MQ,Martinique,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,MQ,Martinique,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,MQ,Martinique,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,MQ,Martinique,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,MT,Malta,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,2,2,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,MT,Malta,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,MT,Malta,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,MT,Malta,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.10,50.00
+2025-10-27,play.iokwu.top,MX,Mexico,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,30,3,33,33,10.0000,0.18,6.00
+2025-10-27,play.iokwu.top,MX,Mexico,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,12,1,12,12,8.3333,0.09,7.50
+2025-10-27,play.iokwu.top,MX,Mexico,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,29,1,32,32,3.4483,0.20,6.90
+2025-10-27,play.iokwu.top,MX,Mexico,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,28,1,31,31,3.5714,0.21,7.50
+2025-10-27,play.iokwu.top,MY,Malaysia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,29,1,31,31,3.4483,0.11,3.79
+2025-10-27,play.iokwu.top,MY,Malaysia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,14,2,14,14,14.2857,0.06,4.29
+2025-10-27,play.iokwu.top,MY,Malaysia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,29,1,31,31,3.4483,0.11,3.79
+2025-10-27,play.iokwu.top,MY,Malaysia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,29,2,31,31,6.8966,0.11,3.79
+2025-10-27,play.iokwu.top,MZ,Mozambique,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MZ,Mozambique,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MZ,Mozambique,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,NG,Nigeria,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,1,5,5,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,NG,Nigeria,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,NG,Nigeria,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,5,5,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,NG,Nigeria,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,1,4,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,NL,Netherlands,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,57,2,57,57,3.5088,1.29,22.63
+2025-10-27,play.iokwu.top,NL,Netherlands,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,28,1,28,28,3.5714,0.81,28.93
+2025-10-27,play.iokwu.top,NL,Netherlands,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,56,3,57,57,5.3571,1.38,24.64
+2025-10-27,play.iokwu.top,NL,Netherlands,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,56,4,57,57,7.1429,1.36,24.29
+2025-10-27,play.iokwu.top,NO,Norway,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,11,1,11,11,9.0909,0.25,22.73
+2025-10-27,play.iokwu.top,NO,Norway,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,6,0,6,6,0.0000,0.14,23.33
+2025-10-27,play.iokwu.top,NO,Norway,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,11,1,11,11,9.0909,0.24,21.82
+2025-10-27,play.iokwu.top,NO,Norway,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,11,1,11,11,9.0909,0.22,20.00
+2025-10-27,play.iokwu.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,49,2,52,52,4.0816,1.32,26.94
+2025-10-27,play.iokwu.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,23,0,23,23,0.0000,0.83,36.09
+2025-10-27,play.iokwu.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,51,2,52,52,3.9216,1.20,23.53
+2025-10-27,play.iokwu.top,NZ,New Zealand,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,51,2,52,52,3.9216,1.26,24.71
+2025-10-27,play.iokwu.top,OM,Oman,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,OM,Oman,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,OM,Oman,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,OM,Oman,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,PA,Panama,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,PA,Panama,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,PA,Panama,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,PA,Panama,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,PE,Peru,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,PE,Peru,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,PE,Peru,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,7,0,7,7,0.0000,0.02,2.86
+2025-10-27,play.iokwu.top,PE,Peru,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,7,0,7,7,0.0000,0.02,2.86
+2025-10-27,play.iokwu.top,PF,French Polynesia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,PF,French Polynesia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PF,French Polynesia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PF,French Polynesia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,PH,Philippines,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,20,1,20,20,5.0000,0.03,1.50
+2025-10-27,play.iokwu.top,PH,Philippines,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,7,1,7,7,14.2857,0.01,1.43
+2025-10-27,play.iokwu.top,PH,Philippines,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,19,1,19,19,5.2632,0.03,1.58
+2025-10-27,play.iokwu.top,PH,Philippines,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,19,2,19,19,10.5263,0.03,1.58
+2025-10-27,play.iokwu.top,PK,Pakistan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,5,0,5,5,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,PK,Pakistan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PK,Pakistan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,5,0,5,5,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,PK,Pakistan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,5,5,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,PL,Poland,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,36,1,37,37,2.7778,0.39,10.83
+2025-10-27,play.iokwu.top,PL,Poland,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,12,1,13,13,8.3333,0.17,14.17
+2025-10-27,play.iokwu.top,PL,Poland,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,36,2,37,37,5.5556,0.39,10.83
+2025-10-27,play.iokwu.top,PL,Poland,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,35,3,37,37,8.5714,0.42,12.00
+2025-10-27,play.iokwu.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,29,1,30,30,3.4483,0.32,11.03
+2025-10-27,play.iokwu.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,13,0,13,13,0.0000,0.14,10.77
+2025-10-27,play.iokwu.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,27,1,29,29,3.7037,0.25,9.26
+2025-10-27,play.iokwu.top,PR,Puerto Rico,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,28,1,30,30,3.5714,0.33,11.79
+2025-10-27,play.iokwu.top,PS,Palestine,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PS,Palestine,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PS,Palestine,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PS,Palestine,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PT,Portugal,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,38,2,41,41,5.2632,0.46,12.11
+2025-10-27,play.iokwu.top,PT,Portugal,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,17,1,18,18,5.8824,0.26,15.29
+2025-10-27,play.iokwu.top,PT,Portugal,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,38,1,41,41,2.6316,0.44,11.58
+2025-10-27,play.iokwu.top,PT,Portugal,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,38,3,41,41,7.8947,0.46,12.11
+2025-10-27,play.iokwu.top,QA,Qatar,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,QA,Qatar,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,QA,Qatar,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RE,Réunion,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RE,Réunion,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RE,Réunion,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RE,Réunion,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RO,Romania,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,147,8,148,148,5.4422,1.05,7.14
+2025-10-27,play.iokwu.top,RO,Romania,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,67,3,67,67,4.4776,0.63,9.40
+2025-10-27,play.iokwu.top,RO,Romania,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,145,7,147,147,4.8276,1.02,7.03
+2025-10-27,play.iokwu.top,RO,Romania,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,146,9,148,148,6.1644,1.03,7.05
+2025-10-27,play.iokwu.top,RS,Serbia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,1,2,2,50.0000,0.02,10.00
+2025-10-27,play.iokwu.top,RS,Serbia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RS,Serbia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,RS,Serbia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.02,10.00
+2025-10-27,play.iokwu.top,RU,Russia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,RU,Russia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,RU,Russia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,21,1,23,23,4.7619,0.18,8.57
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,11,1,11,11,9.0909,0.11,10.00
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,21,2,23,23,9.5238,0.17,8.10
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,21,2,23,23,9.5238,0.19,9.05
+2025-10-27,play.iokwu.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,88,3,90,90,3.4091,1.19,13.52
+2025-10-27,play.iokwu.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,42,3,42,42,7.1429,0.68,16.19
+2025-10-27,play.iokwu.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,88,5,90,90,5.6818,1.20,13.64
+2025-10-27,play.iokwu.top,SE,Sweden,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,87,3,90,90,3.4483,1.14,13.10
+2025-10-27,play.iokwu.top,SG,Singapore,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,12,0,13,13,0.0000,0.29,24.17
+2025-10-27,play.iokwu.top,SG,Singapore,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,0,4,4,0.0000,0.11,27.50
+2025-10-27,play.iokwu.top,SG,Singapore,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,13,0,13,13,0.0000,0.34,26.15
+2025-10-27,play.iokwu.top,SG,Singapore,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,12,0,13,13,0.0000,0.31,25.83
+2025-10-27,play.iokwu.top,SI,Slovenia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,SI,Slovenia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,SI,Slovenia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,SI,Slovenia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,SK,Slovakia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,11,1,11,11,9.0909,0.19,17.27
+2025-10-27,play.iokwu.top,SK,Slovakia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,SK,Slovakia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,11,0,11,11,0.0000,0.18,16.36
+2025-10-27,play.iokwu.top,SK,Slovakia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,11,2,11,11,18.1818,0.18,16.36
+2025-10-27,play.iokwu.top,SO,Somalia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,SO,Somalia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,SO,Somalia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,SO,Somalia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,SV,El Salvador,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,0,4,4,0.0000,0.03,7.50
+2025-10-27,play.iokwu.top,SV,El Salvador,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,SV,El Salvador,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,4,1,4,4,25.0000,0.02,5.00
+2025-10-27,play.iokwu.top,SV,El Salvador,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.03,7.50
+2025-10-27,play.iokwu.top,TH,Thailand,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,1,7,7,14.2857,0.04,5.71
+2025-10-27,play.iokwu.top,TH,Thailand,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,1,2,2,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,TH,Thailand,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,7,1,7,7,14.2857,0.03,4.29
+2025-10-27,play.iokwu.top,TH,Thailand,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,7,0,7,7,0.0000,0.04,5.71
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,1,2,2,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,UA,Ukraine,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,9,0,9,9,0.0000,0.13,14.44
+2025-10-27,play.iokwu.top,UA,Ukraine,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,4,1,4,4,25.0000,0.09,22.50
+2025-10-27,play.iokwu.top,UA,Ukraine,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,9,1,9,9,11.1111,0.13,14.44
+2025-10-27,play.iokwu.top,UA,Ukraine,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,8,0,9,9,0.0000,0.12,15.00
+2025-10-27,play.iokwu.top,US,United States,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3936,224,4518,4107,5.6911,83.76,21.28
+2025-10-27,play.iokwu.top,US,United States,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1751,124,1948,1764,7.0817,46.42,26.51
+2025-10-27,play.iokwu.top,US,United States,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3954,211,4529,4088,5.3364,86.17,21.79
+2025-10-27,play.iokwu.top,US,United States,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3954,211,4516,4113,5.3364,85.51,21.63
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,4,1,4,4,25.0000,0.02,5.00
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,4,4,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,4,0,4,4,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,VE,Venezuela,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,15,1,15,15,6.6667,0.04,2.67
+2025-10-27,play.iokwu.top,VE,Venezuela,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,6,1,6,6,16.6667,0.02,3.33
+2025-10-27,play.iokwu.top,VE,Venezuela,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,16,1,16,16,6.2500,0.05,3.13
+2025-10-27,play.iokwu.top,VE,Venezuela,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,15,1,15,15,6.6667,0.04,2.67
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,1,3,3,33.3333,0.03,10.00
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.03,10.00
+2025-10-27,play.iokwu.top,VN,Vietnam,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,7,0,7,7,0.0000,0.02,2.86
+2025-10-27,play.iokwu.top,VN,Vietnam,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,VN,Vietnam,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,VN,Vietnam,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,7,0,7,7,0.0000,0.02,2.86
+2025-10-27,play.iokwu.top,XK,Kosovo,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,XK,Kosovo,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,XK,Kosovo,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,XK,Kosovo,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,ZA,South Africa,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,84,3,90,90,3.5714,0.48,5.71
+2025-10-27,play.iokwu.top,ZA,South Africa,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,35,5,36,36,14.2857,0.27,7.71
+2025-10-27,play.iokwu.top,ZA,South Africa,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,82,6,89,89,7.3171,0.52,6.34
+2025-10-27,play.iokwu.top,ZA,South Africa,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,85,3,90,90,3.5294,0.57,6.71
+2025-10-27,play.iokwu.top,ZM,Zambia,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZM,Zambia,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZM,Zambia,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZM,Zambia,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZW,Zimbabwe,ON_PAGE,ca-pub-2710847267323217:1151547799,In-page,play.iokwu.top_1003_home3,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZW,Zimbabwe,ON_PAGE,ca-pub-2710847267323217:5230393605,In-page,play.iokwu.top_1003_detail1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZW,Zimbabwe,ON_PAGE,ca-pub-2710847267323217:9748540341,In-page,play.iokwu.top_1003_home1,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZW,Zimbabwe,ON_PAGE,ca-pub-2710847267323217:9912191876,In-page,play.iokwu.top_1003_home2,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,read.iqyco.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6570071644,In-page,read.iqyco.top_10012_home1,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:6824140946,In-page,read.waqqw.top_10012_detail3,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:8642438277,In-page,read.waqqw.top_10012_detail4,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:9231619301,In-page,read.waqqw.top_10012_detail5,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:9450304280,In-page,read.waqqw.top_10012_detail1,ca-pub-2710847267323217,1,0,2,1,0.0000,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ON_PAGE,ca-pub-2710847267323217:9755209002,In-page,read.waqqw.top_10012_detail2,ca-pub-2710847267323217,1,0,2,2,0.0000,0.00,0.00
+2025-10-27,www.bprtb.top,US,United States,ON_PAGE,ca-pub-2710847267323217:5957830530,In-page,bprtb.top_1003_home1,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,www.cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:1116707671,In-page,cmuaw.top_1005_home5,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:4781438751,In-page,cmuaw.top_1005_home2,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6047237205,In-page,cmuaw.top_1005_home3,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:6888727340,In-page,cmuaw.top_1005_home1,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,ON_PAGE,ca-pub-2710847267323217:7243950566,In-page,cmuaw.top_1005_home4,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,AU,Australia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,3,2,0.0000,0.02,20.00
+2025-10-27,bprtb.top,AU,Australia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,bprtb.top,BE,Belgium,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,BE,Belgium,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,CA,Canada,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,3,1,0,0.00,0.00
+2025-10-27,bprtb.top,CA,Canada,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,CH,Switzerland,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,4,0,0,0.00,0.00
+2025-10-27,bprtb.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,0,0,0.00,0.00
+2025-10-27,bprtb.top,DE,Germany,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,DE,Germany,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,DK,Denmark,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,DK,Denmark,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,ES,Spain,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,5,1,0,0.00,0.00
+2025-10-27,bprtb.top,ES,Spain,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,1,0,0.00,0.00
+2025-10-27,bprtb.top,FR,France,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,7,1,0,0.00,0.00
+2025-10-27,bprtb.top,FR,France,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,1,0,0.00,0.00
+2025-10-27,bprtb.top,GB,United Kingdom,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,2,0,0.0000,0.01,10.00
+2025-10-27,bprtb.top,GB,United Kingdom,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,0,0,0.00,0.00
+2025-10-27,bprtb.top,GH,Ghana,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,GH,Ghana,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,IT,Italy,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,3,0,0,0.00,0.00
+2025-10-27,bprtb.top,IT,Italy,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,JM,Jamaica,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,LV,Latvia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,0,0,0.0000,0.01,10.00
+2025-10-27,bprtb.top,LV,Latvia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,NL,Netherlands,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,NZ,New Zealand,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,2,2,0.0000,0.04,13.33
+2025-10-27,bprtb.top,NZ,New Zealand,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,PR,Puerto Rico,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.08,80.00
+2025-10-27,bprtb.top,PR,Puerto Rico,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,bprtb.top,PT,Portugal,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,RO,Romania,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,8,0,0,0.00,0.00
+2025-10-27,bprtb.top,RO,Romania,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,SE,Sweden,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,3,1,0.0000,0.03,30.00
+2025-10-27,bprtb.top,SE,Sweden,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,1,0,0.00,0.00
+2025-10-27,bprtb.top,SK,Slovakia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,0,0,0.0000,0.02,20.00
+2025-10-27,bprtb.top,US,United States,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,78,4,0.0000,0.57,190.00
+2025-10-27,bprtb.top,US,United States,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,26,4,0,0.00,0.00
+2025-10-27,bprtb.top,VN,Vietnam,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,VN,Vietnam,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,bprtb.top,ZA,South Africa,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,bprtb.top,ZA,South Africa,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,US,United States,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,cmuaw.top,US,United States,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,oocgs.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.00,0.00
+2025-10-27,oocgs.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,3,2,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,44,3,47,47,6.8182,1.01,22.95
+2025-10-27,play.iokwu.top,AE,United Arab Emirates,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,3,1,33,33,33.3333,0.17,56.67
+2025-10-27,play.iokwu.top,AL,Albania,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,AL,Albania,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,6,6,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,AM,Armenia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,1,9,9,12.5000,0.02,2.50
+2025-10-27,play.iokwu.top,AM,Armenia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,9,9,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,AO,Angola,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,0,5,5,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,AO,Angola,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,5,5,0,0.00,0.00
+2025-10-27,play.iokwu.top,AR,Argentina,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,16,2,18,18,12.5000,0.10,6.25
+2025-10-27,play.iokwu.top,AR,Argentina,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,10,10,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,AT,Austria,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,49,3,59,52,6.1224,1.30,26.53
+2025-10-27,play.iokwu.top,AT,Austria,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,41,39,0.0000,0.05,50.00
+2025-10-27,play.iokwu.top,AU,Australia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,182,14,204,199,7.6923,7.02,38.57
+2025-10-27,play.iokwu.top,AU,Australia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,7,0,175,174,0.0000,0.41,58.57
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.03,7.50
+2025-10-27,play.iokwu.top,AZ,Azerbaijan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,BB,Barbados,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BB,Barbados,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,BE,Belgium,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,156,10,164,161,6.4103,3.17,20.32
+2025-10-27,play.iokwu.top,BE,Belgium,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,5,1,143,137,20.0000,0.19,38.00
+2025-10-27,play.iokwu.top,BG,Bulgaria,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,10,1,11,11,10.0000,0.13,13.00
+2025-10-27,play.iokwu.top,BG,Bulgaria,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,9,9,0,0.00,0.00
+2025-10-27,play.iokwu.top,BH,Bahrain,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,BH,Bahrain,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,3,3,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BN,Brunei,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,BN,Brunei,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,BR,Brazil,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,28,1,32,32,3.5714,0.17,6.07
+2025-10-27,play.iokwu.top,BR,Brazil,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,32,32,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,BS,Bahamas,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,2,2,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,BS,Bahamas,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,BY,Belarus,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,3,3,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,BY,Belarus,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,CA,Canada,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,261,21,276,266,8.0460,6.97,26.70
+2025-10-27,play.iokwu.top,CA,Canada,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,10,2,233,230,20.0000,0.50,50.00
+2025-10-27,play.iokwu.top,CG,Congo - Brazzaville,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,CH,Switzerland,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,57,6,66,61,10.5263,2.39,41.93
+2025-10-27,play.iokwu.top,CH,Switzerland,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,1,51,51,50.0000,0.16,80.00
+2025-10-27,play.iokwu.top,CL,Chile,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.03,7.50
+2025-10-27,play.iokwu.top,CL,Chile,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,CM,Cameroon,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,CM,Cameroon,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,4,4,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,CO,Colombia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,42,3,44,44,7.1429,0.19,4.52
+2025-10-27,play.iokwu.top,CO,Colombia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,1,34,34,50.0000,0.01,5.00
+2025-10-27,play.iokwu.top,CR,Costa Rica,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,3,3,0.0000,0.02,6.67
+2025-10-27,play.iokwu.top,CR,Costa Rica,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,CY,Cyprus,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5,0,5,5,0.0000,0.07,14.00
+2025-10-27,play.iokwu.top,CY,Cyprus,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,1,5,5,100.0000,0.03,30.00
+2025-10-27,play.iokwu.top,CZ,Czechia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,58,3,59,59,5.1724,0.91,15.69
+2025-10-27,play.iokwu.top,CZ,Czechia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,41,41,0.0000,0.06,30.00
+2025-10-27,play.iokwu.top,DE,Germany,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,241,14,257,251,5.8091,7.85,32.57
+2025-10-27,play.iokwu.top,DE,Germany,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,4,1,186,179,25.0000,0.36,90.00
+2025-10-27,play.iokwu.top,DK,Denmark,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,39,1,39,39,2.5641,0.89,22.82
+2025-10-27,play.iokwu.top,DK,Denmark,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,24,24,0.0000,0.08,40.00
+2025-10-27,play.iokwu.top,DO,Dominican Republic,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,22,2,23,23,9.0909,0.07,3.18
+2025-10-27,play.iokwu.top,DO,Dominican Republic,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,22,22,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EC,Ecuador,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,1,8,8,12.5000,0.03,3.75
+2025-10-27,play.iokwu.top,EC,Ecuador,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,8,8,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EE,Estonia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,EE,Estonia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,EG,Egypt,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,7,1,7,7,14.2857,0.02,2.86
+2025-10-27,play.iokwu.top,EG,Egypt,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,7,7,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,ES,Spain,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,82,7,104,88,8.5366,1.09,13.29
+2025-10-27,play.iokwu.top,ES,Spain,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,6,1,89,82,16.6667,0.17,28.33
+2025-10-27,play.iokwu.top,FI,Finland,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,29,2,29,29,6.8966,1.23,42.41
+2025-10-27,play.iokwu.top,FI,Finland,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,26,26,0.0000,0.04,40.00
+2025-10-27,play.iokwu.top,FR,France,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,237,16,262,240,6.7511,3.17,13.38
+2025-10-27,play.iokwu.top,FR,France,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,8,1,205,196,12.5000,0.19,23.75
+2025-10-27,play.iokwu.top,GB,United Kingdom,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,443,28,539,454,6.3205,8.24,18.60
+2025-10-27,play.iokwu.top,GB,United Kingdom,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,20,4,438,386,20.0000,0.58,29.00
+2025-10-27,play.iokwu.top,GE,Georgia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,11,1,11,11,9.0909,0.07,6.36
+2025-10-27,play.iokwu.top,GE,Georgia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,GF,French Guiana,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,0,5,5,0.0000,0.06,15.00
+2025-10-27,play.iokwu.top,GF,French Guiana,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,1,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,GH,Ghana,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,GI,Gibraltar,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,GI,Gibraltar,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,GP,Guadeloupe,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.16,40.00
+2025-10-27,play.iokwu.top,GP,Guadeloupe,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,GR,Greece,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,32,1,33,33,3.1250,0.52,16.25
+2025-10-27,play.iokwu.top,GR,Greece,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,1,26,26,50.0000,0.06,30.00
+2025-10-27,play.iokwu.top,GT,Guatemala,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,3,3,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,GT,Guatemala,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,GY,Guyana,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,1,8,6,16.6667,0.02,3.33
+2025-10-27,play.iokwu.top,GY,Guyana,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,5,5,0,0.00,0.00
+2025-10-27,play.iokwu.top,HN,Honduras,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,12,0,12,12,0.0000,0.03,2.50
+2025-10-27,play.iokwu.top,HN,Honduras,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,HR,Croatia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,6,6,0.0000,0.04,13.33
+2025-10-27,play.iokwu.top,HR,Croatia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,HU,Hungary,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,48,3,52,52,6.2500,0.68,14.17
+2025-10-27,play.iokwu.top,HU,Hungary,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,43,43,0,0.00,0.00
+2025-10-27,play.iokwu.top,ID,Indonesia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,1,7,7,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,ID,Indonesia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,IE,Ireland,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,44,5,47,47,11.3636,0.83,18.86
+2025-10-27,play.iokwu.top,IE,Ireland,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,3,1,43,43,33.3333,0.16,53.33
+2025-10-27,play.iokwu.top,IL,Israel,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,11,1,11,11,9.0909,0.21,19.09
+2025-10-27,play.iokwu.top,IL,Israel,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,10,10,0.0000,0.06,60.00
+2025-10-27,play.iokwu.top,IN,India,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,0,9,9,0.0000,0.02,2.50
+2025-10-27,play.iokwu.top,IN,India,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,8,8,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,IQ,Iraq,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,IQ,Iraq,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,IT,Italy,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,198,10,242,206,5.0505,2.94,14.85
+2025-10-27,play.iokwu.top,IT,Italy,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,9,1,191,173,11.1111,0.29,32.22
+2025-10-27,play.iokwu.top,JM,Jamaica,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,18,1,24,24,5.5556,0.09,5.00
+2025-10-27,play.iokwu.top,JM,Jamaica,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,1,13,13,100.0000,0.01,10.00
+2025-10-27,play.iokwu.top,JO,Jordan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,1,6,6,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,JO,Jordan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,JP,Japan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,19,1,22,22,5.2632,0.49,25.79
+2025-10-27,play.iokwu.top,JP,Japan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,20,20,0,0.00,0.00
+2025-10-27,play.iokwu.top,KE,Kenya,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,1,1,1,100.0000,0.00,0.00
+2025-10-27,play.iokwu.top,KE,Kenya,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,KH,Cambodia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,23,0,23,23,0.0000,0.07,3.04
+2025-10-27,play.iokwu.top,KH,Cambodia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,13,13,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,1,3,3,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,KN,St. Kitts & Nevis,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,KR,South Korea,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,1,9,9,12.5000,0.24,30.00
+2025-10-27,play.iokwu.top,KR,South Korea,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,9,9,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KW,Kuwait,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5,0,6,6,0.0000,0.04,8.00
+2025-10-27,play.iokwu.top,KW,Kuwait,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,KY,Cayman Islands,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,KZ,Kazakhstan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,LB,Lebanon,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,0,7,7,0.0000,0.01,2.50
+2025-10-27,play.iokwu.top,LB,Lebanon,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,7,7,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,LK,Sri Lanka,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,1,4,4,33.3333,0.01,3.33
+2025-10-27,play.iokwu.top,LK,Sri Lanka,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,LT,Lithuania,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,13,1,13,13,7.6923,0.41,31.54
+2025-10-27,play.iokwu.top,LT,Lithuania,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,6,6,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,LU,Luxembourg,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,9,2,9,9,22.2222,0.23,25.56
+2025-10-27,play.iokwu.top,LU,Luxembourg,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,LV,Latvia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,12,1,12,12,8.3333,0.54,45.00
+2025-10-27,play.iokwu.top,LV,Latvia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,1,8,8,100.0000,0.02,20.00
+2025-10-27,play.iokwu.top,MA,Morocco,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,1,10,10,12.5000,0.01,1.25
+2025-10-27,play.iokwu.top,MA,Morocco,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,9,9,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MD,Moldova,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,9,0,9,9,0.0000,0.09,10.00
+2025-10-27,play.iokwu.top,MD,Moldova,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,MF,St. Martin,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,3,3,0.0000,0.01,3.33
+2025-10-27,play.iokwu.top,MF,St. Martin,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,3,3,0,0.00,0.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MK,North Macedonia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,ML,Mali,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5,1,5,5,20.0000,0.01,2.00
+2025-10-27,play.iokwu.top,ML,Mali,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,5,5,0,0.00,0.00
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,MP,Northern Mariana Islands,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,4,4,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,MQ,Martinique,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5,0,5,5,0.0000,0.06,12.00
+2025-10-27,play.iokwu.top,MQ,Martinique,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,5,5,0,0.00,0.00
+2025-10-27,play.iokwu.top,MT,Malta,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,3,3,0.0000,0.06,20.00
+2025-10-27,play.iokwu.top,MT,Malta,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,3,3,0.0000,0.03,30.00
+2025-10-27,play.iokwu.top,MX,Mexico,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,36,2,42,42,5.5556,0.28,7.78
+2025-10-27,play.iokwu.top,MX,Mexico,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,38,38,0.0000,0.03,15.00
+2025-10-27,play.iokwu.top,MY,Malaysia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,40,3,46,44,7.5000,0.17,4.25
+2025-10-27,play.iokwu.top,MY,Malaysia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,1,39,39,50.0000,0.02,10.00
+2025-10-27,play.iokwu.top,MZ,Mozambique,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,MZ,Mozambique,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,NC,New Caledonia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,NG,Nigeria,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5,0,7,7,0.0000,0.01,2.00
+2025-10-27,play.iokwu.top,NG,Nigeria,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,NL,Netherlands,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,81,6,83,82,7.4074,2.27,28.02
+2025-10-27,play.iokwu.top,NL,Netherlands,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,68,67,0.0000,0.17,85.00
+2025-10-27,play.iokwu.top,NO,Norway,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,16,1,17,17,6.2500,0.42,26.25
+2025-10-27,play.iokwu.top,NO,Norway,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,16,16,0.0000,0.03,30.00
+2025-10-27,play.iokwu.top,NZ,New Zealand,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,68,5,73,73,7.3529,2.09,30.74
+2025-10-27,play.iokwu.top,NZ,New Zealand,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,3,0,67,67,0.0000,0.23,76.67
+2025-10-27,play.iokwu.top,OM,Oman,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,5,5,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,OM,Oman,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,5,5,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,PA,Panama,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,0,7,7,0.0000,0.03,5.00
+2025-10-27,play.iokwu.top,PA,Panama,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,PE,Peru,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,9,0,10,10,0.0000,0.05,5.56
+2025-10-27,play.iokwu.top,PE,Peru,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,PF,French Polynesia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,PF,French Polynesia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,PH,Philippines,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,26,1,26,26,3.8462,0.04,1.54
+2025-10-27,play.iokwu.top,PH,Philippines,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,22,22,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PK,Pakistan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,1,7,7,16.6667,0.01,1.67
+2025-10-27,play.iokwu.top,PK,Pakistan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,PL,Poland,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,45,2,49,49,4.4444,0.59,13.11
+2025-10-27,play.iokwu.top,PL,Poland,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,43,43,0.0000,0.04,20.00
+2025-10-27,play.iokwu.top,PR,Puerto Rico,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,38,2,41,41,5.2632,0.41,10.79
+2025-10-27,play.iokwu.top,PR,Puerto Rico,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,3,1,41,41,33.3333,0.13,43.33
+2025-10-27,play.iokwu.top,PS,Palestine,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,PS,Palestine,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,1,1,1,100.0000,0.00,0.00
+2025-10-27,play.iokwu.top,PT,Portugal,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,52,4,59,56,7.6923,0.68,13.08
+2025-10-27,play.iokwu.top,PT,Portugal,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,1,43,43,50.0000,0.04,20.00
+2025-10-27,play.iokwu.top,QA,Qatar,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,QA,Qatar,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.04,40.00
+2025-10-27,play.iokwu.top,RE,Réunion,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,RE,Réunion,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.03,30.00
+2025-10-27,play.iokwu.top,RO,Romania,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,183,11,213,186,6.0109,1.93,10.55
+2025-10-27,play.iokwu.top,RO,Romania,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,7,0,198,181,0.0000,0.14,20.00
+2025-10-27,play.iokwu.top,RS,Serbia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,1,3,3,33.3333,0.03,10.00
+2025-10-27,play.iokwu.top,RS,Serbia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,2,2,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,RU,Russia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,RU,Russia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,28,2,34,34,7.1429,0.33,11.79
+2025-10-27,play.iokwu.top,SA,Saudi Arabia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,21,21,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,SE,Sweden,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,119,7,129,121,5.8824,2.17,18.24
+2025-10-27,play.iokwu.top,SE,Sweden,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,2,0,115,104,0.0000,0.12,60.00
+2025-10-27,play.iokwu.top,SG,Singapore,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,16,2,16,16,12.5000,0.51,31.88
+2025-10-27,play.iokwu.top,SG,Singapore,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,11,11,0,0.00,0.00
+2025-10-27,play.iokwu.top,SI,Slovenia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.02,20.00
+2025-10-27,play.iokwu.top,SI,Slovenia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,play.iokwu.top,SK,Slovakia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,12,1,12,12,8.3333,0.21,17.50
+2025-10-27,play.iokwu.top,SK,Slovakia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,SO,Somalia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,SO,Somalia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,2,2,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,SV,El Salvador,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,6,1,7,7,16.6667,0.02,3.33
+2025-10-27,play.iokwu.top,SV,El Salvador,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,7,7,0,0.00,0.00
+2025-10-27,play.iokwu.top,TH,Thailand,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,1,9,9,12.5000,0.04,5.00
+2025-10-27,play.iokwu.top,TH,Thailand,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,8,8,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,2,2,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,TT,Trinidad & Tobago,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,2,0,0.00,0.00
+2025-10-27,play.iokwu.top,UA,Ukraine,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,12,0,13,13,0.0000,0.21,17.50
+2025-10-27,play.iokwu.top,UA,Ukraine,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,13,13,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,US,United States,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,5384,345,6329,5674,6.4079,148.59,27.60
+2025-10-27,play.iokwu.top,US,United States,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,266,39,5363,5161,14.6617,15.63,58.76
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,0,6,6,0.0000,0.02,5.00
+2025-10-27,play.iokwu.top,UZ,Uzbekistan,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,6,6,0,0.00,0.00
+2025-10-27,play.iokwu.top,VE,Venezuela,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,20,1,21,21,5.0000,0.07,3.50
+2025-10-27,play.iokwu.top,VE,Venezuela,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,18,18,0,0.00,0.00
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,0,4,4,0.0000,0.04,10.00
+2025-10-27,play.iokwu.top,VI,U.S. Virgin Islands,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,4,4,0,0.00,0.00
+2025-10-27,play.iokwu.top,VN,Vietnam,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,8,0,9,9,0.0000,0.03,3.75
+2025-10-27,play.iokwu.top,VN,Vietnam,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,10,10,0.0000,0.01,10.00
+2025-10-27,play.iokwu.top,XK,Kosovo,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,4,1,4,4,25.0000,0.01,2.50
+2025-10-27,play.iokwu.top,XK,Kosovo,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,4,4,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZA,South Africa,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,103,7,125,117,6.7961,0.79,7.67
+2025-10-27,play.iokwu.top,ZA,South Africa,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,5,1,111,106,20.0000,0.06,12.00
+2025-10-27,play.iokwu.top,ZM,Zambia,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,2,0,4,4,0.0000,0.01,5.00
+2025-10-27,play.iokwu.top,ZM,Zambia,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,1,0,3,3,0.0000,0.00,0.00
+2025-10-27,play.iokwu.top,ZW,Zimbabwe,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,3,0,4,4,0.0000,0.01,3.33
+2025-10-27,read.iqyco.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,read.iqyco.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,0,0,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.00,0.00
+2025-10-27,read.waqqw.top,KR,South Korea,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,www.bprtb.top,US,United States,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,1,0,1,1,0.0000,0.04,40.00
+2025-10-27,www.bprtb.top,US,United States,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,1,1,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,ANCHOR,AUTO_ADS,Anchor,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
+2025-10-27,www.cmuaw.top,CN,China,INTERSTITIAL,AUTO_ADS,Vignette,Auto ads,ca-pub-2710847267323217,0,0,2,0,0,0.00,0.00
